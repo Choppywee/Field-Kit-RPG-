@@ -1,0 +1,41 @@
+FieldKit 0.9.9j — ammo transfer, persistent capacity and main Lab tabs
+
+Input evidence: supplied vise.log excerpt (FieldKit 0.9.9h).
+- Shop purchases succeeded via BUCK ME; "Game ammunition capacity unavailable"
+  occurred repeatedly. Stock item drop guard refused a native transaction.
+  No evidence of an actual SET_PED_AMMO_BY_TYPE request in those failures.
+- Cross-checked the local VISE 0.9.9 SDK native profile and the supplied
+  scripts/examples/test_custom_weapon_mod.luau. The type and weapon
+  capacity calls both use h,buf,u32->b; output checked before mutation.
+  Stock removal/consume argument ABI not verified; stock item unchanged.
+
+PASS: official SDK strict checker, 29 .luau scripts, 0 errors / warnings.
+PASS: actual-script simulated host (Lua 5.3 mechanical Luau compatibility harness):
+- All prior menu/equip/locker alias, F6, both controller inventory chord
+  orders, combat UI, Party/companion spawning, pet protection, garage,
+  loading art, controller binding and native Settings schema tests.
+- Nine unified main tabs / 27 viewport-page combinations; all 11 inventory
+  filters fit; two upgrade layouts manually inspected from actual draw traces.
+- BUCK ME ammo purchase, both capacity failures preserving reserve, documented
+  weapon-specific fallback, exact withdrawal, withdraw available, explicit
+  deposit, partial observed settlement, drop/recover exact ammo type and
+  reserve, ordinary supply drop/recover, capacity payment/refund, clothing
+  rank, flight, weapon damage, unsupported Fire rate refusal, perk toggle,
+  phone Lab unlock/rank sharing without duplicate charge, same-save reload.
+- Backpack v2-v7 migration, v8 serialization, 10 paid ranks and maximum,
+  capacity + talent scaling, 700-round cache and partial pickups.
+PASS: independent loading, pet protection, screen state, party store,
+  horde, additions, arcade elites, aviation, spawn-point and talent suites.
+PASS: regenerated 6 existing mock-screen loading previews; 4 original scenes
+  unchanged. New upgrade preview PNGs are mock data, not gameplay captures.
+PASS: installer manifest coverage and stock ASI/plugin files unchanged.
+
+Limitations: No GTA VI executable/native runtime or Windows PowerShell
+installer session was run here. Native maximum queries can still both fail;
+the mod then refuses to alter reserves. A stable partial readback is reconciled
+only during an uninterrupted blocked menu session; unknown/interrupted writes
+remain conservatively reserved to avoid duplicate grants. Stock native
+consumables remain stock-wheel only; virtual FieldKit caches are not physical
+props. Fire rate and gun attachments still use existing locked-native behavior.
+Existing backpack data is migrated to v8; restore pre-update save and VISE
+data before running an older release. The full installer is included.

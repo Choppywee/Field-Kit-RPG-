@@ -1,0 +1,217 @@
+Historical inline source notes relocated to keep the main script below the VISE watcher size limit.
+-- Migrate the inventory shortcut once; later user remaps remain intact.
+-- Reserve the shoulders for the five main pages. Upgrade only the old
+-- default category bindings; retain alternate user-defined controls.
+-- Documented stock item identifiers; ownership remains entirely game-native.
+-- All FieldKit modules share the same two native enumeration bridges.
+-- Coalesce requests in a bounded cadence instead of letting each consumer
+-- independently trigger an expensive managed-array scan.
+-- Only cancel an in-flight background creation request, never existing
+-- zombies, response units or aircraft. Queued player orders hold priority.
+            -- Reject unknown/base body/grooming items. Preserve exact variant.
+-- Backpack persistence and real ammo transfer. Story blobs are tied to the
+-- loaded playthrough; VISE's local storage is a fallback for unavailable bridges.
+    -- Initialize once. Never replace an unread/invalid existing save with a starter kit.
+        -- Fall back only on explicit unavailable/not-supported responses, not
+        -- temporary read failures or unknown errors.
+-- Prefer the exact native ammo family, including a currently drawn weapon's
+-- loaded variant. Both capacity queries use the signatures in VISE's SDK.
+    -- Only reconcile observed movement within a continuous protected menu
+    -- session. No automatic replay or refund when readback is unknown.
+-- Auto-load owned reserve once per ammo family per protected inventory visit,
+-- prioritizing the purchased family. Explicit deposits/drops suppress auto-
+-- loading that family for the rest of this visit. No mutation while firing,
+-- outside the input-protected inventory, or during weapon/outfit transitions.
+        -- Put the first-purchase throwable catalog above ordinary supplies.
+    -- Shared ammo hashes are represented once, even with several weapon types.
+        -- Sweep 12 sectors around the player, alternating short and long radius.
+-- A bounded virtual corpse cache is committed only against the active
+-- character's ready story-save ledger. Never grant direct inventory items.
+            -- Earn two persistent workshop ranks, satisfying the same rarity
+            -- thresholds and applying the same existing gameplay effects.
+        -- A mutation may have succeeded before a host fault. Avoid duplicating
+        -- a consumed item and report uncertainty rather than claiming healing.
+    -- No verified script ABI for issuing the native consume request or dropping
+    -- its GUID. Hand off to the authentic game wheel without changing counts.
+-- A phone, camera, fishing rod, etc. can be the current "weapon" at
+-- attach point 0. Resolve native wielded/selected hashes separately and never
+-- accept a utility as a Workshop target, regardless of its inventory entry.
+    -- Stock tools are explicitly excluded. An unclassified runtime hash may
+    -- instead be a real firearm, including a unique weapon not in our catalog.
+        -- Update already scanned rows rather than waiting for the next full pass.
+    -- Fallback only to a genuinely carried selected weapon. An explicit
+    -- unarmed result is not treated as holding an old firearm.
+    -- A holstered but still selected and carried gun is valid for the workshop.
+    -- Don't retain a firearm when a different combat weapon is actually drawn.
+-- One picker model for both the main menu and phone Workshop. The completed
+-- inventory scan supplies owned firearms (including locker entries); cursor
+-- and target are keyed by hash, never by a mutable sorted list index.
+        -- A newly equipped runtime firearm can be resolved before the next
+        -- complete inventory scan. Only the previously verified target may
+        -- supplement the scanned rows, and ownership is checked again.
+    -- Confirm on a stat row opens the list (rank +/- retains the existing
+    -- left/right controls). In the list, confirm selects, never purchases.
+        -- Never charge while browsing, and do not trust a stale scan after
+        -- a weapon has been sold, lost, or changed to a different character.
+-- Upgrade identity is the same base kit used by the original Lab. A color
+-- variant shares its unlock; we show one entry per kit, not multiple charges.
+    -- Re-read a verified index rather than trusting the old wardrobe snapshot
+    -- or running a massive synchronous enumeration in a purchase frame.
+-- Inventory GUID return values and script GUID buffers may use different
+-- DWORD order. Never mutate until the actual native record verifies the item.
+-- The native held type can differ from the item hash in the owned locker
+-- record. Resolve the exact CURRENT weapon GUID, never a selected/utility
+-- hash or a guessed alias. Cache only record lookups; the current GUID is
+-- re-read on each relevant gameplay tick so same-type variants cannot borrow
+-- another instance's upgrade target. Actual damage writes still use live type.
+    -- Existing ranks paid under a raw type remain usable as a fallback;
+    -- newly selected owned-item ranks take precedence when present.
+    -- Root slot indices 0..12 are verified for 1.0.2.1. Traverse the
+    -- real inventory records when the hash-only GUID native returns no match.
+    -- The wardrobe container cannot contain firearms and is excluded.
+    -- At most 16 nodes per tick and 768 nodes per equip; no bulk item grants.
+-- The weapon native and inventory native can expose different type hashes
+-- for unique items. Compare the actual current weapon GUID, but do not accept
+-- a mere selected/holstered GUID in place of an in-hand weapon.
+    -- On a stored weapon, do not equate the current/selected hash to an
+    -- actual successful draw while the player is still wielding another item.
+        -- A requested inventory equip can briefly move the item between views.
+        -- Never submit another mutation during that gap.
+    -- Read the actual in-hand native, not the void return from the selection call.
+    -- Native selection/transfer runs on tick, independently of local input.
+    -- Keep the menu input protection active; do not let confirm/attack/wheel
+    -- inputs leak to gameplay while a requested weapon is being drawn.
+            -- For real locker entries the actual stock trunk transaction
+            -- must materialize the weapon before a draw. The native bridge
+            -- builds its pointer list in retained C storage, not a Luau buf.
+            -- Non-trunk categories or unsupported loaded bridges retain the
+            -- previous bounded selection route. Never grant a replacement.
+            -- No acknowledged materialization, do not run a second mutating
+            -- operation on an item the native may still be processing.
+        -- Generic inventory equip is a fallback, not a prerequisite.
+        -- If automatic slot 0 is rejected, try only the real recorded slot
+        -- from this exact item. Never guess a destination or create a weapon.
+        -- The native is a bool even though its handler exposes an i32
+        -- return cell; the upper 24 bits are not a success indication.
+                -- Allow pending weapon draws to settle even after the generic
+                -- inventory native has refused. No repeated mutation.
+            -- Toggle again only after a confirmed change from stored to
+            -- carried; otherwise retry explicit draw without toggling.
+        -- VISE trainer uses the alternate final argument 4, while the official
+        -- custom-weapon example uses 0. Try that alternate once, not every frame.
+    -- Keep the inventory visible. The menu service advances this job on
+    -- subsequent safe ticks, with the usual native readback and timeouts.
+    -- Removed garments (including initial worn pieces not in the wardrobe query) remain
+    -- session-local, anchored to the same player. Never grant or clone game inventory.
+                -- Some pursuit/activity states report a mission flag. Permit
+                -- inventory alone during wanted gameplay, not pet/garage/RPG actions.
+-- Original FieldKit Lab phone tile and companion viewport.
+-- Both surfaces call the same Lab model and mutation path. Preserve independent
+-- phone page/cursor state even if a native call raises an unexpected fault.
+-- Registration is independent of ped/mission/weapon state and the inventory switch.
+-- An accepted tile id means queued, not necessarily visible until the next grid fill.
+            -- Prefer the last firearm observed before taking out the phone.
+                -- Release only this app's wait marker, never a different mod's overlay.
+-- Native helper owns the actual PauseMenu row. A short heartbeat prevents a stuck
+-- pause router if the Luau script fails or is reloaded. F6 is a free-roam fallback.
+            -- Keep the previously compiled native fallback positional schema stable.
+-- Menu shoulders are reserved for the nine primary pages. Local grouping
+-- retains remapped keyboard and non-shoulder pad binds, plus trigger aliases.
+    -- Legacy gameplay shortcuts remain valid in gameplay, but a plain
+    -- reserved main-tab key/shoulder must not shadow navigation inside a menu.
+    -- A pause can report a zero game delta. Make the menu debounce/heartbeat
+    -- advance in those ticks rather than permanently sticking.
+            -- While capturing Party, a lone shoulder can be the first half
+            -- of a chord. Wait for the second button instead of binding it.
+    -- Recovery navigation is deliberately fixed even if general menu binds are changed.
+        -- Keep Settings open until the normal tick verifies a live safe player.
+-- A transition initializes only the destination page. It never closes/reopens
+-- the shell, clears another page's save data, or runs a second input handler.
+        -- Gameplay may be unsafe on a later return; reacquire HP then.
+    -- Equip and locker transfers are asynchronous. Do not cancel merely
+    -- because the inventory window is visible, and do not dispatch another
+    -- inventory action (or a second equip) until this transaction finishes.
+            -- The direct inventory shortcut closes the UI, not the equip.
+    -- Consume the held direct chord so its shoulder/down components do not
+    -- repeat primary-tab navigation or roster movement on subsequent ticks.
+        -- Pause only submissions; retain the existing population between menus.
+    -- Observe during missions and in vehicles; inventory safety guards only apply
+    -- to opening the UI. Nothing about XP mutates game entities.
+    -- Progression effects follow only the active verified protagonist, including
+    -- the vehicle they actually drive. Pause during missions/cutscenes.
+    -- Effects only follow verified currently worn items; reset on failed reads,
+    -- outfit changes, disabled settings, save switches and safety boundaries.
+        -- Clothing and RPG strength compose in the one melee-effect owner.
+    -- Temporary pause for Lab, stock phone, inventory and flight. Player perks
+    -- are session-only; saved weapon preferences resume in verified free roam.
+            -- Reopen the protected inventory in the middle of a draw without
+            -- treating the display shortcut itself as an equip cancellation.
+    -- While ready, suppress only the game action for the stock wheel.
+    -- Fails open if the configured suppression cannot run.
+-- Original scalable HUD. Rendering is read-only; all native mutations happen on tick.
+    -- Original category pictograms, no extracted game assets.
+    -- Uniform internal coordinates; fit on calibrated phone screen.
+    -- Anchor to the actual viewport, not the 16:9 menu safe area.
+-- Header uses a fixed 1600x900 coordinate system, while each existing page
+-- occupies the same reduced content viewport below it. This preserves grid
+-- geometry and ensures the tab strip never overlaps any page content.
+    -- Left: worn equipment, weapon slots and live health/armor.
+    -- Right: dense six-column item grid and filter strip.
+    -- Fit all 11 current filters inside the 988px content area.
+    -- If future filters exceed 11, follow the active filter with a
+    -- moving window; shoulder/Q/E navigation remains cyclic.
+    -- Wide selected-item tray: details and actions stay in view without hiding the grid.
+-- Settings fallback for older VISE versions where native Settings cannot register.
+        -- Sweep 12 sectors around the player, alternating short and long radius.
+-- A bounded virtual corpse cache is committed only against the active
+-- character's ready story-save ledger. Never grant direct inventory items.
+            -- Earn two persistent workshop ranks, satisfying the same rarity
+            -- thresholds and applying the same existing gameplay effects.
+        -- A mutation may have succeeded before a host fault. Avoid duplicating
+        -- a consumed item and report uncertainty rather than claiming healing.
+    -- No verified script ABI for issuing the native consume request or dropping
+    -- its GUID. Hand off to the authentic game wheel without changing counts.
+    -- Stock tools are explicitly excluded. An unclassified runtime hash may
+    -- instead be a real firearm, including a unique weapon not in our catalog.
+        -- Update already scanned rows rather than waiting for the next full pass.
+    -- Fallback only to a genuinely carried selected weapon. An explicit
+    -- unarmed result is not treated as holding an old firearm.
+    -- A holstered but still selected and carried gun is valid for the workshop.
+    -- Don't retain a firearm when a different combat weapon is actually drawn.
+-- One picker model for both the main menu and phone Workshop. The completed
+-- inventory scan supplies owned firearms (including locker entries); cursor
+-- and target are keyed by hash, never by a mutable sorted list index.
+        -- A newly equipped runtime firearm can be resolved before the next
+        -- complete inventory scan. Only the previously verified target may
+        -- supplement the scanned rows, and ownership is checked again.
+    -- Confirm on a stat row opens the list (rank +/- retains the existing
+    -- left/right controls). In the list, confirm selects, never purchases.
+        -- Never charge while browsing, and do not trust a stale scan after
+        -- a weapon has been sold, lost, or changed to a different character.
+    -- At most 16 nodes per tick and 768 nodes per equip; no bulk item grants.
+-- Original FieldKit Lab phone tile and companion viewport.
+-- Migrate the inventory shortcut once; later user remaps remain intact.
+-- Reserve the shoulders for the five main pages. Upgrade only the old
+-- default category bindings; retain alternate user-defined controls.
+-- Documented stock item identifiers; ownership remains entirely game-native.
+-- All FieldKit modules share the same two native enumeration bridges.
+-- Coalesce requests in a bounded cadence instead of letting each consumer
+-- independently trigger an expensive managed-array scan.
+-- Only cancel an in-flight background creation request, never existing
+-- zombies, response units or aircraft. Queued player orders hold priority.
+            -- Reject unknown/base body/grooming items. Preserve exact variant.
+-- Backpack persistence and real ammo transfer. Story blobs are tied to the
+-- loaded playthrough; VISE's local storage is a fallback for unavailable bridges.
+    -- Initialize once. Never replace an unread/invalid existing save with a starter kit.
+        -- Fall back only on explicit unavailable/not-supported responses, not
+        -- temporary read failures or unknown errors.
+-- Prefer the exact native ammo family, including a currently drawn weapon's
+-- loaded variant. Both capacity queries use the signatures in VISE's SDK.
+    -- Only reconcile observed movement within a continuous protected menu
+    -- session. No automatic replay or refund when readback is unknown.
+-- Auto-load owned reserve once per ammo family per protected inventory visit,
+-- prioritizing the purchased family. Explicit deposits/drops suppress auto-
+-- loading that family for the rest of this visit. No mutation while firing,
+-- outside the input-protected inventory, or during weapon/outfit transitions.
+        -- Put the first-purchase throwable catalog above ordinary supplies.
+    -- Shared ammo hashes are represented once, even with several weapon types.

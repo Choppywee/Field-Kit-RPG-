@@ -1,0 +1,1 @@
+FieldKit soundtrack slots 01.mp3 to 20.mp3. Put your own lawfully obtained MP3 here with the game closed. Select the matching slot in Settings > Soundtrack. Existing local slots are retained. This public installer does not contain copyrighted music.

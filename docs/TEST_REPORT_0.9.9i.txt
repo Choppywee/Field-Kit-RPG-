@@ -1,0 +1,24 @@
+FieldKit 0.9.9i — Pet protection and Party controls
+PASS strict VISE 0.9.9 profile validator: 29 Luau files, zero errors/warnings.
+PASS full simulated actual-script integration: pet purchase defaults protected;
+    toggled OFF/ON via Y/RMB and F6; refused native writes do not claim success;
+    periodic verification restores protection after flag reset; recalls restore
+    original flags; redeploy protects again; confirmed intentional kill bypasses
+    protection; unconfirmed kill re-protects; previous training/abandon/funds
+    functions and passive bonuses unchanged.
+PASS standalone pet tests: exact animal/mission guards, unowned/human exclusion,
+    read/write refusal, original naturally immune flag retained, restore
+    retry and suspension, conflicting old bindings preserved on upgrade.
+PASS Party shortcut opens/closes, supports both shoulder chord orders and
+    held-key debounce; direct tab switch from Settings/Character; controller
+    bind capture waits for second chord button and remaps; existing legacy ASI
+    snapshot width and first controller position unchanged; Party on/off
+    retains four recruited roster records.
+PASS previous unified inventory/equip/shop, companions/garage, Outbreak,
+    aviation, talent, corpse, loading, settings and spawn-point regressions.
+PASS updated Party and Pets loading artwork visually inspected, original
+    cinematic and remaining menu artwork unchanged.
+No live GTA VI session or actual Windows installer process tested.
+Native names verified in supplied VISE 1.0.2.1 profile. Mock tests verify
+the damageable readback/restore pathway, not every possible engine damage
+or scripted-death code path. No resurrection or global protection is applied.

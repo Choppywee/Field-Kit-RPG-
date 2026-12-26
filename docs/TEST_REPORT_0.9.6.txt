@@ -1,0 +1,21 @@
+FieldKit 0.9.6 — emergency response & panic
+Offline validation:
+* VISE strict Luau validator: 10 script files; zero errors or warnings.
+* All ten distributed Luau scripts compiled.
+* Full mock host suite: PASS, including prior inventory, locker, purchases, stats,
+  Outbreak AI, blood, traffic, XP and persistence, plus 2x/4x rate and crowd cadence.
+* Dedicated response test: PASS, ambient service registration, player last-vehicle
+  exclusion, observed fire suppression, checkpoint halt, synthetic VISE accepted
+  creation plus crew/seat confirmation and release.
+* Native C tests: PASS, pause, progression and vehicle scan mock, locker and audio.
+* All 15 shipped audio files decoded successfully; mixer limits and stereo gains tested.
+* Windows x64 ASI builds: pause, progression, audio rebuilt; locker unchanged.
+
+Limitations: No live GTA VI or Vodka process available. Actual native acceptance,
+managed nearby vehicle array layout, road tasks, actor model loadouts, spawn
+availability, movement-rate clamping, bleeding coverage, emergency arrival,
+vehicle collision frequency, and Windows audio playback are not live verified.
+Checkpoints are vehicle/guard positions, not barricade props. No random forced
+vehicle explosions. No automatic paramedic healing. The optional reinforcements
+use VISE creation requests and confirm observed models and seat, with timeout.
+User-provided audio redistribution rights have not been independently verified.

@@ -1,0 +1,9 @@
+FieldKit 0.9.9c — Unified interface verification
+
+PASS: VISE 0.9.9 strict validator, 21 Luau script files, zero errors and warnings.
+PASS: native-free screen model: exclusive flags, five-tab navigation, wraparound, disabled states, modal guards, native pause restriction, cleanup.
+PASS: actual main-script tick and HUD render functions under existing VISE mock; legacy entry shortcuts including controller, all five tab bodies, keyboard/controller navigation and wraparound, independent settings categories and inventory filters, search/context routing, keyboard binding capture, delayed native close event, native pause, unsafe transition blocking, damage closure, master disable/enable. Every main tab rendered at 1280x720, 1920x1080, 3440x1440; 5 primary tabs and 11 inventory filters verified within their panels. No caught runtime or HUD exceptions.
+PASS: previously included party ledger/runtime tests, horde and Street Thrash tests, arcade population/elite models, ammo shop, corpse retention, progression and talent tests.
+PASS: archive integrity and four unchanged native ASI files.
+
+The main-script test ran via a temporary mechanical Luau-to-Lua 5.3 compatibility conversion using texlua and mocked VISE native responses. Original .luau sources retained in release. Full historical Luau CLI mock suite was not executed because the Luau CLI is unavailable. No live Vodka game session was accessible; actual native runtime behavior cannot be confirmed. Real pause mode remains settings-only to avoid game-world actions in a paused context.

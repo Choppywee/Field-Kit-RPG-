@@ -1,0 +1,5 @@
+FieldKit 0.9.9g installer package verification
+PASS: 5511 exact payload paths, SHA-256 hashes and sizes; two legacy removals; protected-path exclusions; Windows launcher line endings.
+All gameplay scripts, plugins, native source and assets identical to the previously verified 0.9.9g package.
+Installer supports standard and configured custom VISE directories; operation confirms exact file count, checks closed-game processes, backs up existing files, and attempts rollback if a write fails.
+Windows PowerShell was not available on this build host. The PowerShell code and batch launcher have not been executed. An isolated Windows test fixture is included.

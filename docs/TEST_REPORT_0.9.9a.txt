@@ -1,0 +1,6 @@
+PASS — strict VISE SDK script validator: 18 scripts, zero errors/warnings.
+PASS — arcade_elites_test.lua: actual pure O.variant function, all 100 deterministic buckets, ordinary 88/10/2 and arcade 0/98/2 allocation, global and independent switches.
+PASS — horde_test.lua: previous queue/arrival tests, exact model streaming fallback and independent toggle, confirmed non-human arcade ped, three-actor arcade cap and continued normal reinforcement selection.
+PASS — additions_test.lua: previous ammo and corpse retention.
+PASS — talent_test.lua: previous progression and talent ledger, UI node bounds; mechanically adapted pure progression compatibility prefix.
+All four native ASIs from 0.9.9 unchanged. No live Vodka/VISE game testing, actual minigame model availability, or full Luau host integration suite. The engine may refuse the model streaming requests, entity creation, glow, health or behavior changes.

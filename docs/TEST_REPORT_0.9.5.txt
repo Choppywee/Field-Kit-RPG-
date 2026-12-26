@@ -1,0 +1,85 @@
+FieldKit 0.9.5 — offline verification
+OK: 9 .luau file(s) checked (0 errors, 0 warnings)
+All nine Luau scripts compiled successfully.
+PASS backpack model: serialization, validation, capacity, exact transfer, reservation
+PASS state model: assignment, compatibility, swapping, clearing, loss
+PASS host simulation: native settings, disabled registration, pause events, phone lifecycle, B, thumbnails, armor & ammo, deferred weapon equip
+PASS 0.9.1d: reported zero generic equip is bypassed by direct slot-safe GUID draw
+PASS 0.9.1d: alternate direct GUID toggle and native DWORD order
+PASS 0.9.1d: alternate GUID mode 0 and actual in-hand GUID identity
+PASS 0.9.1d: actual recorded slot fallback after automatic slot refusal
+PASS 0.9.1d: all-refusal and full slots preserve ownership, no duplicate grants
+PASS 0.9.1e: real locker container path, trunk transaction before draw, signed live type hash, no duplicate mutation
+PASS 0.9.1e: refused and lost-ack trunk paths preserve original item and do not retry mutation
+PASS 0.9.1a: mode fallback, silent refusal timeout, injury cancels queue
+PASS 0.9.1c: controller chord, old chord retired, no shoulder-only activation
+PASS 0.9.1c: all 11 filter tabs stay within panel at 720p, 1080p and ultrawide
+PASS host simulation: owned wardrobe, armor slot, remove and reapply exact pair
+PASS host simulation: game pickup acquisition detected
+PASS backpack host: food consumption, live ammo deposit/withdraw and shop purchase
+PASS interrupted ammo transfer: durable journal, exact recovery, no native replay
+PASS persistent story generation, script reload, local storage fallback
+PASS medical: live counts, stack split, context, saved ground drop/recover, stock-wheel handoff
+PASS FieldKit Lab: native phone tile, fallback, upgrade persistence, armor/punch, jump, flight, landing, item highlight, unequip
+PASS 0.9.1 combat: explicit raycast impacts, explosion radius requests, fire, lightning, ghost, mission/reload cleanup
+PASS storage handoff: existing native trunk query; no weapon grant or transfer
+PASS new inventory: search, sort, favorites, movement and damage guards
+PASS host simulation: native refusal, mission gate, disable, cleanup
+PASS migration and phone icon fallback
+PASS progression: exact level curve, cap, point allocations, per-character persistence, damage/kill attribution, quest dedupe, C screen and story advancement
+PASS progression story save binding and generation isolation
+PASS 0.9.0 native effects: bounded rank scaling, real health/stamina/muscle, focus, reduction modifiers, driving, refund, character cleanup, no compounding
+PASS 0.8.1 HUD: proportional animated top-edge bar, rollover, green fill, bottom XP and level notifications, character reset and cap
+PASS 0.9.1 F6: XP sliders, live cap, keyboard binding capture, LS opens character, signed inventory
+PASS 0.9.1 dealer purchase, cop exclusion, civilian sale, live wallet and custom cash cache
+PASS 0.9.1b: phone utility 784F rejection, pinned firearm, native wielded fallback, owned-only cash debits, gameplay damage and unique gun classification
+PASS 0.9.1 workshop ranks, rarity, paid reapplication, dealer storage
+PASS 0.9.3 Outbreak: density cap, safe interiors, verified infection, one-shot loot, speed, health and world cleanup
+PASS 0.9.3 survival: gunfire, night, nutrition, horde, reanimation, boss glow/ignition, NPC targeting and objective loot
+PASS 0.9.5 audio: distinct voices, cadence, stereo pan, death clip, elite growl, UI silence, mute, toggle
+PASS 0.9.4 Outbreak: minimum nearby, service cursor, blood retries/override/glow/trails, unarmed enforcement, escape routing, player vehicle guards, crash reanimation and traffic restoration
+PASS 0.9.2 Outbreak: 50% eligible population, explicit cross-faction combat, fleeing survivors, exclusion guards, varied cosmetics, markers, stable roles and cleanup
+PASS 0.9.2 Outbreak: seventh F6/pause settings tab, toggle and density persistence
+PASS 0.9.3 BUCK ME debit, exact refund, persistence, independent wallet and no fallback
+ALL FIELDKIT OFFLINE TESTS PASSED
+Native host and audio tests:
+FieldKit: pause bridge loaded (native fallback)
+FieldKit: native pause row registered
+FieldKit: control center script unavailable; F6 after returning to gameplay
+FieldKit: pause selected, control center requested
+FieldKit: pause selected, control center requested
+FieldKit: pause selected, control center requested
+FieldKit: pause page timed out; stock input released
+PASS native pause bridge: registration, selection, Lua readiness, command capture, timeout, close and cleanup
+PASS native progression bridge: target guard, managed array bounds, handle encoding, request lifecycle
+FieldKit Locker: native storage bridge loaded
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: native_slot_or_equip_refused item=D20C3144 inv=C0000003
+FieldKit Locker: not_verified_weapon_container item=D20C3144 inv=C0000003
+FieldKit Locker: not_verified_weapon_container item=D20C3144 inv=C0000003
+FieldKit Locker: unsupported_build item=D20C3144 inv=C0000003
+FieldKit Locker: already_carried item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_refused item=D20C3144 inv=C0000003
+FieldKit Locker: player_changed item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_bridge_busy item=D20C3144 inv=C0000003
+PASS native locker bridge: exact stock storage list, parent and item verification, signed inventory, one take, native bool refusal, cancellation, player check, retained memory, full-slot safety
+PASS native audio: all 10 supplied PCM clips decode, strict command validation, stereo gains, four voice cap, death priority, saturation and end of playback
+plugins/fieldkit-audio.asi:    PE32+ executable for MS Windows 6.00 (DLL), x86-64, 7 sections
+plugins/fieldkit-locker.asi:   PE32+ executable for MS Windows 6.00 (DLL), x86-64, 7 sections
+plugins/fieldkit-pause.asi:    PE32+ executable for MS Windows 6.00 (DLL), x86-64, 7 sections
+plugins/fieldkit-progress.asi: PE32+ executable for MS Windows 6.00 (DLL), x86-64, 7 sections
+No live Windows audio or GTA VI gameplay test was performed.

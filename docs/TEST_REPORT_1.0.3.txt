@@ -1,0 +1,22 @@
+FIELDKIT INVENTORY 1.0.3 — OUTBREAK NATIVE CRASH-SAFETY
+
+Live VISE 1.0.0 log:
+FieldKit: 1.0.2 loaded
+FieldKit: Outbreak active: target 85% infected
+live native trampoline faulted: EXCEPTION_ACCESS_VIOLATION writing address zero
+FieldKit: PED::ADD_RELATIONSHIP_GROUP: vise.native.call failed: internal
+
+The source passed a NULL u64 to a mandatory output pointer. The supplied VISE SDK vise_game.hpp declares a writable u32* outGroupHash32. VISE 1.0 sdk/luau/vise.d.luau supports the buf argument as a writable buffer address. The corrected call uses a four-byte buffer and verifies the returned hash before relationship assignments.
+
+The launcher fatal engine offset is different; causality of the later crash is not proven. Modmee logged a severe 253465 us tick, not a fatal exception.
+
+Validation:
+- Pre-change packaged regression passed.
+- Post-change packaged regression: 43 PASS lines plus party runtime; new relationship success and fail-closed cases covered.
+- Strict SDK validation with normalized documented package imports: 43 sources, zero errors/warnings.
+- All five native C harnesses passed from package root; initial run of the audio test from staging root failed due to relative WAV lookup, corrected by using proper test working directory. No native binary edits.
+- Manifest, exact legacy ownership and 65-file package budget verified.
+- All other payload contents identical except release identifiers and the corrected module. No MP3 distributed.
+- No actual Windows setup or in-game testing performed.
+
+Install using FieldKit_Setup.bat > Update. After load confirm FieldKit 1.0.3, Outbreak active, no relationship native fault, and matching relationship group hashes. Send the new vise.log if it still crashes.
