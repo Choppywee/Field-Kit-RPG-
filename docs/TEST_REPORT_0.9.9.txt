@@ -1,6 +1,0 @@
-PASS: VISE SDK strict validator, 18 Luau files, zero errors/warnings.
-PASS: additions_test.lua (LuaTeX) — ammo deduplication by native ammo type, throwable refill packs, partial batch price, capacity refusal; corpse death/mission safeguards, no double claim, confirmed retention, distance release, toggle cleanup, cap, reset.
-PASS: horde_test.lua — prior queue tests plus dedicated Street Thrash exact-ID streaming despite failed generic pre-validation, toggle cancellation, confirmed newly observed matching non-human arcade ped.
-PASS: talent_test.lua — all prior 381 talent logos, 64 usable talents, purchase and prestige codec checks, all tree node bounds; pure progression prefix with Lua-compatible mechanical substitutions.
-PASS: generated icon inventory and preview; each known catalog clothing/weapon id and supply has its own PNG. The illustrations are representative, not extracted exact in-game textures.
-NOT RUN: live VISE/Vodka, game-native corpse retention, exact arcade rendering/streaming, real payments or ammunition transfers, full Luau host regression (CLI not installed). Native ASIs unchanged.

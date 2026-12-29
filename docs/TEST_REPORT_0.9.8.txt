@@ -1,7 +1,0 @@
-FieldKit 0.9.8 — offline checks
-PASS: VISE SDK strict native/script validator — 16 Luau scripts, 0 errors, 0 warnings.
-PASS: tests/talent_test.lua in LuaTeX Lua 5.3 — 381 unique IDs and PNG assets, 64 enabled entries, all enabled prerequisites, no prerequisite cycles, purchase/rank/level gates, capped effects, disabled modules, respec accounting, prestige limit and ten cycles, serialized ledger corruption handling, every visible node rendered through mock bounds-checked draw calls.
-PASS: Actual pure progression prefix after mechanical Lua-compatible compound-assignment substitutions — legacy migration decoding, independent points, serialized prestige, attribute and unspent-point retention, XP award modifiers.
-PASS: tests/horde_test.lua — alternate model validation, queue arbitration, arrival confirmation, scan merge, safe zones, zero population, cap, cleanup.
-PASS: native_pause_test.c, native_progress_test.c, native_locker_test.c, native_audio_test.c — original bridge regression tests with host mocks. Existing four ASIs retained from 0.9.7.
-NOT RUN: full Luau CLI/mock-host suite (Luau CLI unavailable), real Windows/Vodka/VISE playback, native gameplay readbacks, appearance streaming or visual verification in game. Tests are not a promise of actual engine-side acceptance.

@@ -1,8 +1,0 @@
-FieldKit 0.9.9b — Survivor Party verification
-- VISE 0.9.9 strict native signature validator: 20 Luau files, zero errors/warnings.
-- Party ledger test: 140 hires / 3 pages, level 100 cap, monotonically increasing charge, dismissal, fallen, protagonist isolation, reloading, corruption and manifest write refusal.
-- Party runtime mocked tests: verified civilian eligibility, claim timeout without debit, recruitment, follow and combat task requests, paid level changes, health/accuracy readback, dismissal/restoration, observed permanent death.
-- Prior horde, Street Thrash, arcade population, ammo shop, corpse retention, elite variants, progression and talent tests pass.
-- Existing 4 native ASIs byte-identical to 0.9.9a.
-- Standalone runtime test uses a mechanical += conversion for Lua 5.3 (texlua); not a live VISE host. Full Luau mock-host suite unavailable in this environment.
-- No live game test. Actual ownership claim, save capacity, companion behavior, model redeployment and native stat acceptance remain subject to engine support. Party roster is not capped by FieldKit; native streaming/capacity may limit deployed entities.
