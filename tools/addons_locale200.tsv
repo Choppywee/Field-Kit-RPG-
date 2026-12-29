@@ -1,0 +1,43 @@
+ADD-ONS	附加组件	ADD-ONS	COMPLEMENTOS	EXTENSIONS	ДОПОЛНЕНИЯ	附加元件	附加組件
+Enable local add-ons	启用本地附加组件	Lokale Add-ons aktivieren	Activar complementos locales	Activer les extensions locales	Включить локальные дополнения	啟用本機附加元件	啟用本地附加組件
+Allow validated JSON recipes; no additional script slots.	允许已验证的配方，不增加脚本槽位。	Geprüfte Rezepte ohne zusätzliche Skriptplätze zulassen.	Permite recetas validadas sin ocupar más ranuras de scripts.	Autoriser les recettes validées sans script supplémentaire.	Разрешить проверенные рецепты без новых слотов скриптов.	允許已驗證配方，不增加指令碼欄位。	允許已驗證配方，不增加腳本位置。
+Invalid add-on registry	附加组件注册表无效	Ungültiges Add-on-Register	Registro de complementos no válido	Registre d’extensions invalide	Недействительный реестр дополнений	附加元件登錄無效	附加組件登錄無效
+Invalid entries are disabled.	无效条目已禁用。	Ungültige Einträge sind deaktiviert.	Entradas no válidas desactivadas.	Entrées invalides désactivées.	Недействительные записи отключены.	無效項目已停用。	無效項目已停用。
+No local add-ons	没有本地附加组件	Keine lokalen Add-ons	Sin complementos locales	Aucune extension locale	Нет локальных дополнений	沒有本機附加元件	沒有本地附加組件
+Prepare JSON manifests in the addons folder.	在 addons 文件夹中准备 JSON 清单。	JSON-Manifest im Ordner addons vorbereiten.	Prepara manifiestos JSON en la carpeta addons.	Préparer les manifestes JSON dans addons.	Подготовьте JSON-манифесты в папке addons.	在 addons 資料夾準備 JSON 資訊清單。	在 addons 資料夾準備 JSON 清單。
+Discover participating mods	查找已接入的模组	Teilnehmende Mods finden	Buscar mods participantes	Découvrir les mods participants	Найти участвующие моды	尋找已接入的模組	尋找已接入的模組
+Scan the VISE event bus; does not load or unload scripts.	扫描 VISE 事件总线，不加载或卸载脚本。	VISE-Ereignisbus abfragen; keine Skripte laden oder entladen.	Consulta eventos de VISE; no carga ni descarga scripts.	Consulter le bus VISE sans charger ni décharger de scripts.	Опрос шины VISE без загрузки или выгрузки скриптов.	掃描 VISE 事件匯流排，不載入或卸載指令碼。	掃描 VISE 事件匯流排，不載入或卸載腳本。
+REFRESH	刷新	AKTUALISIEREN	ACTUALIZAR	ACTUALISER	ОБНОВИТЬ	重新整理	重新整理
+UNAVAILABLE	不可用	NICHT VERFÜGBAR	NO DISPONIBLE	INDISPONIBLE	НЕДОСТУПНО	無法使用	未能使用
+CRAFT	制作	HERSTELLEN	FABRICAR	FABRIQUER	СОЗДАТЬ	製作	製作
+Cooperative control; state reported by the mod.	协作控制；状态由模组报告。	Kooperative Steuerung; Status vom Mod gemeldet.	Control cooperativo; el mod informa del estado.	Contrôle coopératif ; état signalé par le mod.	Совместное управление; состояние сообщено модом.	協作控制；狀態由模組回報。	協作控制；狀態由模組報告。
+ID CONFLICT	标识冲突	ID-KONFLIKT	CONFLICTO DE ID	CONFLIT D’ID	КОНФЛИКТ ID	識別碼衝突	識別碼衝突
+AWAITING ACK	等待确认	WARTE AUF BESTÄTIGUNG	ESPERANDO CONFIRMACIÓN	EN ATTENTE DE CONFIRMATION	ОЖИДАНИЕ ПОДТВЕРЖДЕНИЯ	等待確認	等待確認
+ACKNOWLEDGED	已确认	BESTÄTIGT	CONFIRMADO	CONFIRMÉ	ПОДТВЕРЖДЕНО	已確認	已確認
+CONTROL REFUSED	控制请求被拒绝	STEUERUNG ABGELEHNT	CONTROL RECHAZADO	CONTRÔLE REFUSÉ	УПРАВЛЕНИЕ ОТКЛОНЕНО	控制要求被拒絕	控制請求被拒絕
+External VISE menu; settings remain owned by that mod.	外部 VISE 菜单；设置仍由该模组管理。	Externes VISE-Menü; Einstellungen gehören zum Mod.	Menú VISE externo; los ajustes pertenecen al mod.	Menu VISE externe ; paramètres gérés par le mod.	Внешнее меню VISE; настройки принадлежат моду.	外部 VISE 選單；設定仍由該模組管理。	外部 VISE 選單；設定仍由該模組管理。
+OPEN MENU	打开菜单	MENÜ ÖFFNEN	ABRIR MENÚ	OUVRIR MENU	ОТКРЫТЬ МЕНЮ	開啟選單	開啟選單
+No participating mods found	未找到已接入的模组	Keine teilnehmenden Mods gefunden	No se encontraron mods participantes	Aucun mod participant trouvé	Участвующие моды не найдены	未找到已接入的模組	未找到已接入的模組
+Unregistered mods are not controlled by FieldKit.	FieldKit 不控制未注册的模组。	FieldKit steuert keine nicht registrierten Mods.	FieldKit no controla mods no registrados.	FieldKit ne contrôle pas les mods non enregistrés.	FieldKit не управляет незарегистрированными модами.	FieldKit 不控制未登錄的模組。	FieldKit 不控制未登錄的模組。
+Add-on preference save refused	附加组件设置保存失败	Add-on-Einstellungen nicht gespeichert	No se guardaron las preferencias del complemento	Échec de l’enregistrement des préférences	Не удалось сохранить настройки дополнения	附加元件設定儲存失敗	附加組件設定儲存失敗
+Mod event bus unavailable	模组事件总线不可用	Mod-Ereignisbus nicht verfügbar	Bus de eventos de mods no disponible	Bus d’événements des mods indisponible	Шина событий модов недоступна	模組事件匯流排無法使用	模組事件匯流排未能使用
+Enable local add-ons first	请先启用本地附加组件	Zuerst lokale Add-ons aktivieren	Activa primero los complementos locales	Activez d’abord les extensions locales	Сначала включите локальные дополнения	請先啟用本機附加元件	請先啟用本地附加組件
+Add-on crafting unavailable in this state	当前状态不能制作附加组件配方	Herstellung in diesem Zustand nicht verfügbar	No se puede fabricar en este estado	Fabrication indisponible dans cet état	Создание в этом состоянии недоступно	目前狀態不能製作配方	目前狀態未能製作配方
+Confirm again to craft and close Settings	再次确认以制作并关闭设置	Erneut bestätigen: herstellen und Einstellungen schließen	Confirma de nuevo para fabricar y cerrar Ajustes	Confirmer à nouveau pour fabriquer et fermer les paramètres	Подтвердите снова для создания и закрытия настроек	再次確認以製作並關閉設定	再次確認以製作並關閉設定
+Recipe ingredients or capacity unavailable	配方材料或容量不足	Zutaten oder Kapazität fehlen	Faltan ingredientes o capacidad	Ingrédients ou capacité insuffisants	Не хватает ингредиентов или места	配方材料或容量不足	配方材料或容量不足
+Add-on recipe completed	附加组件配方已完成	Add-on-Rezept abgeschlossen	Receta del complemento completada	Recette de l’extension terminée	Рецепт дополнения завершён	附加元件配方已完成	附加組件配方已完成
+Add-on recipe save refused	配方保存失败	Rezept konnte nicht gespeichert werden	No se pudo guardar la receta	Échec de l’enregistrement de la recette	Не удалось сохранить рецепт	配方儲存失敗	配方儲存失敗
+Refresh to clear pending mod request	刷新以清除待处理模组请求	Aktualisieren, um offene Mod-Anfrage zu löschen	Actualiza para cancelar solicitud pendiente	Actualiser pour effacer la demande en attente	Обновите, чтобы сбросить ожидающий запрос	重新整理以清除待處理模組要求	重新整理以清除待處理模組請求
+Confirm request to external mod	确认向外部模组发送请求	Anfrage an externen Mod bestätigen	Confirma solicitud al mod externo	Confirmer la demande au mod externe	Подтвердите запрос внешнему моду	確認向外部模組傳送要求	確認向外部模組傳送請求
+UP / DOWN SELECT  |  CONFIRM ACTION  |  CONTEXT REFRESH	上下选择 | 确认操作 | 情境键刷新	AUF/AB AUSWAHL | BESTÄTIGEN | KONTEXT AKTUALISIEREN	ARRIBA/ABAJO ELEGIR | CONFIRMAR | CONTEXTO ACTUALIZAR	HAUT/BAS CHOISIR | CONFIRMER | CONTEXTE ACTUALISER	ВВЕРХ/ВНИЗ ВЫБОР | ПОДТВЕРДИТЬ | КОНТЕКСТ ОБНОВИТЬ	上下選擇 | 確認動作 | 情境鍵重新整理	上下選擇 | 確認操作 | 功能鍵重新整理
+Supply Workshop	物资工坊	Versorgungswerkstatt	Taller de suministros	Atelier de fournitures	Мастерская припасов	物資工坊	物資工場
+Combine existing supplies into emergency kits.	将现有物资组合成急救包。	Vorräte zu Notfallsets kombinieren.	Combina suministros para kits de emergencia.	Combinez les fournitures en kits de secours.	Объединяйте припасы в аптечки.	將現有物資組合成急救包。	將現有物資組合成急救包。
+Assemble first aid kit	制作急救包	Erste-Hilfe-Set herstellen	Preparar botiquín	Assembler une trousse de secours	Собрать аптечку	製作急救包	製作急救包
+Trail ration	便携口粮	Trekkingration	Ración de viaje	Ration de voyage	Походный паёк	隨身口糧	便攜口糧
+Energy bar	能量棒	Energieriegel	Barrita energética	Barre énergétique	Энергетический батончик	能量棒	能量棒
+Water bottle	瓶装水	Wasserflasche	Botella de agua	Bouteille d’eau	Бутылка воды	瓶裝水	樽裝水
+Bandage	绷带	Verband	Venda	Bandage	Бинт	繃帶	繃帶
+First aid kit	急救包	Erste-Hilfe-Set	Botiquín	Trousse de secours	Аптечка	急救包	急救包
+Spare batteries	备用电池	Ersatzbatterien	Pilas de repuesto	Piles de rechange	Запасные батареи	備用電池	後備電池
+Tourniquet	止血带	Tourniquet	Torniquete	Garrot	Жгут	止血帶	止血帶
+Mixed ammo cache	混合弹药包	Gemischter Munitionsvorrat	Alijo de munición mixta	Réserve de munitions mixtes	Смешанный запас патронов	混合彈藥包	混合彈藥包

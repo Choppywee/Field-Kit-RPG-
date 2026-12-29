@@ -1,0 +1,79 @@
+FARM	农场	FARM	GRANJA	FERME	ФЕРМА	農場	農場
+CROP FIELDS	种植区	ACKERFLÄCHEN	CAMPOS DE CULTIVO	CHAMPS CULTIVÉS	ПОЛЯ	耕作區	種植區
+LIVESTOCK PENS	养殖区	TIERGEHEGE	CORRALES	ENCLOS D’ÉLEVAGE	ЗАГОНЫ	畜牧區	畜養區
+Corn	玉米	Mais	Maíz	Maïs	Кукуруза	玉米	粟米
+Wheat	小麦	Weizen	Trigo	Blé	Пшеница	小麥	小麥
+Potatoes	土豆	Kartoffeln	Patatas	Pommes de terre	Картофель	馬鈴薯	薯仔
+Tomatoes	西红柿	Tomaten	Tomates	Tomates	Помидоры	番茄	番茄
+Carrots	胡萝卜	Karotten	Zanahorias	Carottes	Морковь	胡蘿蔔	甘筍
+Cotton	棉花	Baumwolle	Algodón	Coton	Хлопок	棉花	棉花
+Chickens	鸡	Hühner	Gallinas	Poules	Куры	雞隻	雞隻
+Cattle	牛	Rinder	Ganado bovino	Bovins	Коровы	牛隻	牛隻
+Goats	山羊	Ziegen	Cabras	Chèvres	Козы	山羊	山羊
+Pigs	猪	Schweine	Cerdos	Porcs	Свиньи	豬隻	豬隻
+Sheep	绵羊	Schafe	Ovejas	Moutons	Овцы	綿羊	綿羊
+Rabbits	兔子	Kaninchen	Conejos	Lapins	Кролики	兔子	兔仔
+EMPTY PLOT	空地	LEERE PARZELLE	PARCELA VACÍA	PARCELLE VIDE	ПУСТОЙ УЧАСТОК	空地	空置地塊
+READY TO COLLECT	可收获	ERNTEBEREIT	LISTO PARA RECOGER	PRÊT À RÉCOLTER	ГОТОВО К СБОРУ	可採收	可以收成
+NEEDS SUPPLIES	缺少物资	VORRÄTE FEHLEN	FALTAN SUMINISTROS	MANQUE DE RESSOURCES	НУЖНЫ РЕСУРСЫ	缺少物資	物資不足
+WORKER AWAY	工人外出	ARBEITER UNTERWEGS	TRABAJADOR AUSENTE	OUVRIER ABSENT	РАБОТНИК ОТСУТСТВУЕТ	工作人員外出	工人外出
+AUTOMATED	自动化	AUTOMATISIERT	AUTOMATIZADO	AUTOMATISÉ	АВТОМАТИЗИРОВАНО	自動化	自動運作
+CARE QUEUED	养护已安排	PFLEGE VORGEMERKT	CUIDADO PROGRAMADO	ENTRETIEN PLANIFIÉ	УХОД ЗАПЛАНИРОВАН	已排定照料	已安排照料
+NEEDS CARE	需要养护	PFLEGE NÖTIG	NECESITA CUIDADO	ENTRETIEN REQUIS	НУЖЕН УХОД	需要照料	需要照料
+MANUAL CARE	手动养护	MANUELLE PFLEGE	CUIDADO MANUAL	ENTRETIEN MANUEL	РУЧНОЙ УХОД	手動照料	手動照料
+RESOURCE CATALOG	资源目录	RESSOURCENKATALOG	CATÁLOGO DE RECURSOS	CATALOGUE DES RESSOURCES	КАТАЛОГ РЕСУРСОВ	資源目錄	資源目錄
+CROP PLOT {1}-{2}	种植地 {1}-{2}	ACKER {1}-{2}	PARCELA {1}-{2}	PARCELLE {1}-{2}	ПОЛЕ {1}-{2}	耕地 {1}-{2}	種植地 {1}-{2}
+ANIMAL PEN {1}-{2}	畜栏 {1}-{2}	GEHEGE {1}-{2}	CORRAL {1}-{2}	ENCLOS {1}-{2}	ЗАГОН {1}-{2}	畜欄 {1}-{2}	畜欄 {1}-{2}
+Bandage	绷带	Verband	Venda	Bandage	Бинт	繃帶	繃帶
+FOOD	食物	NAHRUNG	COMIDA	NOURRITURE	ЕДА	食物	食物
+{1} / FOOD	{1} / 食物	{1} / Nahrung	{1} / comida	{1} / nourriture	{1} / еда	{1} / 食物	{1} / 食物
+{1} / Bandage	{1} / 绷带	{1} / Verband	{1} / venda	{1} / bandage	{1} / бинт	{1} / 繃帶	{1} / 繃帶
+SELECT RESOURCE	选择资源	RESSOURCE WÄHLEN	ELEGIR RECURSO	CHOISIR UNE RESSOURCE	ВЫБРАТЬ РЕСУРС	選擇資源	選擇資源
+COST	费用	KOSTEN	COSTE	COÛT	СТОИМОСТЬ	費用	費用
+PAYMENT ACCOUNT	付款账户	ZAHLUNGSKONTO	CUENTA DE PAGO	COMPTE DE PAIEMENT	СЧЁТ ОПЛАТЫ	付款帳戶	付款戶口
+CONFIRM PURCHASE AGAIN	再次确认购买	KAUF ERNEUT BESTÄTIGEN	CONFIRMAR COMPRA DE NUEVO	CONFIRMER L’ACHAT	ПОДТВЕРДИТЬ ПОКУПКУ	再次確認購買	再次確認購買
+Choose resource, then confirm	选择资源后确认	Ressource wählen und bestätigen	Elige el recurso y confirma	Choisir puis confirmer	Выберите ресурс и подтвердите	選擇資源後確認	選擇資源後確認
+PROGRESS / LEVEL	进度 / 等级	FORTSCHRITT / STUFE	PROGRESO / NIVEL	PROGRESSION / NIVEAU	ПРОГРЕСС / УРОВЕНЬ	進度 / 等級	進度 / 等級
+HARVEST YIELD	收获产量	ERNTEERTRAG	RENDIMIENTO	RENDEMENT	УРОЖАЙ	收成產量	收成產量
+WATER / FEED	水 / 饲料	WASSER / FUTTER	AGUA / PIENSO	EAU / FOURRAGE	ВОДА / КОРМ	水 / 飼料	水 / 飼料
+WORKER	工人	ARBEITER	TRABAJADOR	OUVRIER	РАБОТНИК	工作人員	工人
+Choose settler; confirm assignment	选择居民并确认分配	Siedler wählen; Zuweisung bestätigen	Elige colono y confirma asignación	Choisir le colon et confirmer	Выберите поселенца и подтвердите назначение	選擇居民並確認指派	選擇居民並確認分配
+TEND / COLLECT	养护 / 收获	PFLEGEN / ERNTEN	CUIDAR / RECOGER	ENTRETENIR / RÉCOLTER	УХОД / СБОР	照料 / 採收	照料 / 收成
+TEND	养护	PFLEGEN	CUIDAR	ENTRETENIR	УХОД	照料	照料
+COLLECT	收获	ERNTEN	RECOGER	RÉCOLTER	СОБРАТЬ	採收	收成
+ASSIGN WORKER	分配工人	ARBEITER ZUWEISEN	ASIGNAR TRABAJADOR	AFFECTER UN OUVRIER	НАЗНАЧИТЬ РАБОТНИКА	指派工作人員	分配工人
+UPGRADE	升级	VERBESSERN	MEJORAR	AMÉLIORER	УЛУЧШИТЬ	升級	升級
+REMOVE PLOT	清除地块	PARZELLE ENTFERNEN	QUITAR PARCELA	RETIRER PARCELLE	УДАЛИТЬ УЧАСТОК	移除地塊	移除地塊
+BREED HERD	扩大畜群	HERDE ZÜCHTEN	CRIAR GANADO	AGRANDIR LE TROUPEAU	РАЗВОДИТЬ СТАДО	繁殖擴群	繁殖畜群
+IRRIGATION UPGRADE	升级灌溉	BEWÄSSERUNG AUSBAUEN	MEJORAR RIEGO	AMÉLIORER L’IRRIGATION	УЛУЧШИТЬ ПОЛИВ	升級灌溉	升級灌溉
+CONFIRM AGAIN	再次确认	ERNEUT BESTÄTIGEN	CONFIRMAR DE NUEVO	CONFIRMER À NOUVEAU	ПОДТВЕРДИТЬ СНОВА	再次確認	再次確認
+Breed: {1} food / 2 water	繁殖：{1} 食物 / 2 水	Zucht: {1} Nahrung / 2 Wasser	Cría: {1} comida / 2 agua	Élevage : {1} nourriture / 2 eau	Разведение: {1} еды / 2 воды	繁殖：{1} 食物 / 2 水	繁殖：{1} 食物 / 2 水
+Select plot to manage production	选择地块以管理生产	Parzelle zur Verwaltung wählen	Elige parcela para gestionar producción	Choisir une parcelle à gérer	Выберите участок для управления	選擇地塊以管理生產	選擇地塊管理生產
+Select empty plot to plant or purchase livestock	选择空地种植或购买牲畜	Leere Parzelle zum Anbau oder Tierkauf wählen	Elige parcela vacía para cultivar o comprar ganado	Choisir une parcelle vide pour planter ou acheter du bétail	Выберите пустой участок для посадки или покупки скота	選擇空地種植或購買家畜	選擇空地種植或購買牲畜
+ARROWS / D-PAD SELECT PLOT	方向键 / 十字键选地	PFEILE / STEUERKREUZ PARZELLE	FLECHAS / CRUCETA PARCELA	FLÈCHES / CROIX PARCELLE	СТРЕЛКИ / КРЕСТОВИНА УЧАСТОК	方向鍵 / 十字鍵選地	方向鍵 / 十字鍵選地
+ARROWS / D-PAD SELECT RESOURCE	方向键 / 十字键选资源	PFEILE / STEUERKREUZ RESSOURCE	FLECHAS / CRUCETA RECURSO	FLÈCHES / CROIX RESSOURCE	СТРЕЛКИ / КРЕСТОВИНА РЕСУРС	方向鍵 / 十字鍵選資源	方向鍵 / 十字鍵選資源
+ARROWS / D-PAD SELECT SETTLER	方向键 / 十字键选居民	PFEILE / STEUERKREUZ SIEDLER	FLECHAS / CRUCETA COLONO	FLÈCHES / CROIX COLON	СТРЕЛКИ / КРЕСТОВИНА ПОСЕЛЕНЕЦ	方向鍵 / 十字鍵選居民	方向鍵 / 十字鍵選居民
+ARROWS / D-PAD SELECT ACTION	方向键 / 十字键选操作	PFEILE / STEUERKREUZ AKTION	FLECHAS / CRUCETA ACCIÓN	FLÈCHES / CROIX ACTION	СТРЕЛКИ / КРЕСТОВИНА ДЕЙСТВИЕ	方向鍵 / 十字鍵選動作	方向鍵 / 十字鍵選操作
+CONFIRM	确认	BESTÄTIGEN	CONFIRMAR	CONFIRMER	ПОДТВЕРДИТЬ	確認	確認
+BACK	返回	ZURÜCK	ATRÁS	RETOUR	НАЗАД	返回	返回
+Confirm farm purchase	确认农场购买	Farmkauf bestätigen	Confirma compra agrícola	Confirmer achat agricole	Подтвердите покупку для фермы	確認農場購買	確認農場購買
+Farm plot	农场地块	Farmparzelle	Parcela agrícola	Parcelle agricole	Участок фермы	農場地塊	農場地塊
+Farm assignment saved	农场分配已保存	Farmzuweisung gespeichert	Asignación agrícola guardada	Affectation agricole enregistrée	Назначение сохранено	農場指派已儲存	農場分配已儲存
+Worker unavailable or at assignment limit	工人不可用或已达分配上限	Arbeiter abwesend oder ausgelastet	Trabajador no disponible o al límite	Ouvrier indisponible ou saturé	Работник недоступен или занят	工作人員不可用或已達指派上限	工人未能工作或已達分配上限
+Farm harvest stored	收获已入库	Ernte eingelagert	Cosecha almacenada	Récolte stockée	Урожай сохранён	收成已入庫	收成已入庫
+Farm storage full	农场仓库已满	Farmlager voll	Almacén agrícola lleno	Stockage agricole plein	Хранилище фермы заполнено	農場倉庫已滿	農場倉庫已滿
+Care queued for next cycle	已安排下一轮养护	Pflege für nächsten Zyklus geplant	Cuidado para próximo ciclo	Entretien prévu au prochain cycle	Уход назначен на следующий цикл	已排定下一輪照料	已安排下輪照料
+Care already queued	养护已安排	Pflege bereits geplant	Cuidado ya programado	Entretien déjà prévu	Уход уже запланирован	已排定照料	已安排照料
+Farm maximum level	农场已达最高等级	Farm auf Höchststufe	Granja al nivel máximo	Ferme au niveau maximum	Максимальный уровень фермы	農場已達最高等級	農場已達最高等級
+Farm irrigation	农场灌溉	Farmbewässerung	Riego agrícola	Irrigation agricole	Полив фермы	農場灌溉	農場灌溉
+Breeding requires a ready herd	畜群成熟后才能繁殖	Zucht erfordert eine bereite Herde	La cría requiere ganado listo	L’élevage exige un troupeau prêt	Для разведения нужно зрелое стадо	成熟畜群才能繁殖	成熟畜群才可繁殖
+Confirm herd breeding	确认畜群繁殖	Herdenzucht bestätigen	Confirma cría del ganado	Confirmer la reproduction	Подтвердите разведение стада	確認畜群繁殖	確認畜群繁殖
+Herd expanded	畜群已扩大	Herde vergrößert	Ganado ampliado	Troupeau agrandi	Стадо увеличено	畜群已擴大	畜群已擴大
+Needs settlement food and water	需要定居点食物和水	Nahrung und Wasser der Siedlung nötig	Hace falta comida y agua del asentamiento	Nourriture et eau de la colonie requises	Нужны еда и вода поселения	需要據點食物及水	需要聚居地食物及水
+Confirm plot removal	确认清除地块	Parzellenentfernung bestätigen	Confirma retirada de parcela	Confirmer le retrait de parcelle	Подтвердите удаление участка	確認移除地塊	確認移除地塊
+Farm plot cleared	地块已清除	Farmparzelle geräumt	Parcela despejada	Parcelle libérée	Участок очищен	農場地塊已清空	農場地塊已清空
+Farm plots assigned: {1}	已分配农场地块：{1}	Zugewiesene Farmparzellen: {1}	Parcelas agrícolas asignadas: {1}	Parcelles affectées : {1}	Назначено участков: {1}	已指派農場地塊：{1}	已分配農場地塊：{1}
+Uses settlement water	消耗定居点用水	Verbraucht Siedlungswasser	Usa agua del asentamiento	Utilise l’eau de la colonie	Расходует воду поселения	消耗據點用水	消耗聚居地用水
+Uses settlement food and water	消耗定居点食物和水	Verbraucht Nahrung und Wasser	Usa comida y agua del asentamiento	Utilise nourriture et eau de la colonie	Расходует еду и воду поселения	消耗據點食物及水	消耗聚居地食物及水
+30s care cycle in free roam	自由探索中每30秒照料一次	30 s Pflegezyklus im freien Spiel	Ciclo de cuidado de 30 s en juego libre	Cycle de soin de 30 s en jeu libre	Цикл ухода 30 с в свободной игре	自由探索中每30秒照料一次	自由遊玩時每30秒照料一次
+WORKER AT LIMIT	工人分配已达上限	ARBEITER AUSGELASTET	TRABAJADOR AL LÍMITE	OUVRIER SATURÉ	РАБОТНИК ЗАНЯТ	工作人員已達指派上限	工人已達分配上限

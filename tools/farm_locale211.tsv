@@ -1,0 +1,23 @@
+FARM SUPPLIES	农场物资	FARMBEDARF	SUMINISTROS AGRÍCOLAS	FOURNITURES AGRICOLES	ПРИПАСЫ ФЕРМЫ	農場物資	農場物資	농장 물자
+SEEDS	种子	SAATGUT	SEMILLAS	SEMENCES	СЕМЕНА	種子	種子	씨앗
+FERTILIZER	肥料	DÜNGER	FERTILIZANTE	ENGRAIS	УДОБРЕНИЯ	肥料	肥料	비료
+FARM WATER	农场用水	FARMWASSER	AGUA DE GRANJA	EAU DE FERME	ВОДА ФЕРМЫ	農場用水	農場用水	농업용수
+ANIMAL FEED	动物饲料	TIERFUTTER	PIENSO	ALIMENTS ANIMAUX	КОРМ	動物飼料	牲畜飼料	가축 사료
+SUPPLY	物资	MATERIAL	SUMINISTRO	RESSOURCE	РЕСУРС	物資	物資	물자
+NEXT CYCLE	下个周期	NÄCHSTER ZYKLUS	PRÓXIMO CICLO	PROCHAIN CYCLE	СЛЕД. ЦИКЛ	下個週期	下個周期	다음 주기
+STOCK LASTS	库存预计时长	VORRATSDAUER	DURACIÓN ESTIMADA	DURÉE DU STOCK	ХВАТИТ НА	庫存預估時長	存貨預計時長	재고 예상 지속
+BUY QUANTITY	购买数量	KAUFMENGE	CANTIDAD DE COMPRA	QUANTITÉ À ACHETER	КОЛИЧЕСТВО	購買數量	購買數量	구매 수량
+AUTO RESTOCK THRESHOLDS	自动补货阈值	AUTO-NACHKAUFGRENZEN	UMBRALES DE REPOSICIÓN	SEUILS DE RÉAPPROVISIONNEMENT	ПОРОГИ ПОПОЛНЕНИЯ	自動補貨門檻	自動補貨門檻	자동 보충 기준
+0 = OFF	0 = 关闭	0 = AUS	0 = NO	0 = NON	0 = ВЫКЛ	0 = 關閉	0 = 關閉	0 = 꺼짐
+AUTO RESTOCK	自动补货	AUTO-NACHKAUF	REPOSICIÓN AUTOMÁTICA	RÉAPPROVISIONNEMENT AUTO	АВТОПОПОЛНЕНИЕ	自動補貨	自動補貨	자동 보충
+Up to 100 units per 30s cycle	每30秒周期最多100单位	Bis zu 100 Einheiten je 30 s	Hasta 100 unidades cada 30 s	Jusqu’à 100 unités par cycle de 30 s	До 100 ед. за цикл 30 с	每30秒週期最多100單位	每30秒周期最多100單位	30초 주기마다 최대 100개
+Seeds and fertilizer accelerate crop growth.	种子和肥料加快作物生长。	Saatgut und Dünger beschleunigen das Wachstum.	Semillas y fertilizante aceleran el crecimiento.	Les semences et l’engrais accélèrent la croissance.	Семена и удобрения ускоряют рост.	種子與肥料加速作物生長。	種子及肥料加快作物生長。	씨앗과 비료는 작물 성장을 촉진합니다.
+Water and feed use settlement reserves after farm stock.	农场库存不足时使用定居点的水和食物。	Bei leeren Farmvorräten werden Siedlungsreserven genutzt.	El agua y el pienso usan las reservas del asentamiento si faltan.	L’eau et le fourrage utilisent les réserves du refuge en appoint.	При нехватке воды и корма используются запасы поселения.	農場庫存不足時使用據點的水與食物。	農場存貨不足時使用聚居地的水及食物。	농장 재고 부족 시 정착지의 물과 식량을 사용합니다.
+UP / DOWN SELECT  |  LEFT / RIGHT CHANGE	上下选择 | 左右调整	AUF/AB WÄHLEN | LINKS/RECHTS ÄNDERN	ARRIBA/ABAJO ELEGIR | IZQ./DER. CAMBIAR	HAUT/BAS CHOISIR | GAUCHE/DROITE MODIFIER	ВВЕРХ/ВНИЗ ВЫБОР | ВЛЕВО/ВПРАВО ИЗМЕНЕНИЕ	上下選擇 | 左右調整	上下選擇 | 左右調校	상하 선택 | 좌우 변경
+CONFIRM: BUY / TOGGLE / ACCOUNT	确认：购买 / 开关 / 账户	BESTÄTIGEN: KAUF / SCHALTER / KONTO	CONFIRMAR: COMPRA / INTERRUPTOR / CUENTA	CONFIRMER : ACHAT / BASCULE / COMPTE	ПОДТВЕРДИТЬ: ПОКУПКА / РЕЖИМ / СЧЁТ	確認：購買 / 開關 / 帳戶	確認：購買 / 開關 / 戶口	확인: 구매 / 전환 / 계좌
+BACK TO FARM	返回农场	ZURÜCK ZUR FARM	VOLVER A LA GRANJA	RETOUR À LA FERME	НАЗАД НА ФЕРМУ	返回農場	返回農場	농장으로 돌아가기
+Farm preferences saved	农场设置已保存	Farmeinstellungen gespeichert	Ajustes de granja guardados	Préférences de ferme enregistrées	Настройки фермы сохранены	農場設定已儲存	農場設定已儲存	농장 설정 저장 완료
+Farm stock full	农场库存已满	Farmvorrat voll	Almacén de granja lleno	Stock de ferme plein	Склад фермы заполнен	農場庫存已滿	農場存貨已滿	농장 재고 가득 참
+GLOBAL ACCOUNT	全局账户	GLOBALES KONTO	CUENTA GLOBAL	COMPTE GLOBAL	ОБЩИЙ СЧЁТ	全域帳戶	全域戶口	공통 결제 계좌
+FARM ACCOUNT	农场账户	FARMKONTO	CUENTA DE GRANJA	COMPTE DE FERME	СЧЁТ ФЕРМЫ	農場帳戶	農場戶口	농장 결제 계좌
+LOW STOCK	库存不足	NIEDRIGER VORRAT	POCO STOCK	STOCK FAIBLE	МАЛО ЗАПАСОВ	庫存不足	存貨不足	재고 부족

@@ -1,0 +1,22 @@
+TABS	页面	REGISTERKARTEN	PESTAÑAS	ONGLETS	ВКЛАДКИ	頁面	頁面	탭
+Hide this tab without disabling its gameplay.	仅隐藏页面，不关闭游戏功能。	Nur Registerkarte ausblenden, Spielfunktion bleibt aktiv.	Oculta la pestaña sin desactivar su función.	Masque l’onglet sans désactiver sa fonction.	Скрыть вкладку, не отключая игровую функцию.	僅隱藏頁面，不關閉遊戲功能。	只隱藏頁面，不關閉遊戲功能。	게임 기능은 유지하고 탭만 숨깁니다.
+Hire settler	雇佣定居者	SIEDLER ANHEUERN	CONTRATAR COLONO	RECRUTER UN COLON	НАНЯТЬ ПОСЕЛЕНЦА	招募定居者	招募定居者	정착민 고용
+Housing full	住房已满	UNTERKUNFT VOLL	ALOJAMIENTO LLENO	LOGEMENT COMPLET	ЖИЛЬЁ ЗАПОЛНЕНО	住房已滿	住房已滿	주거 공간 부족
+Confirm settler hire	确认雇佣定居者	Rekrutierung bestätigen	Confirma la contratación	Confirmer le recrutement	Подтвердите найм поселенца	確認招募定居者	確認招募定居者	정착민 고용 확인
+New settler starts at level 1.	新定居者从1级开始。	Neue Siedler beginnen auf Stufe 1.	El nuevo colono empieza en nivel 1.	Le nouveau colon commence au niveau 1.	Новый поселенец начинает с 1 уровня.	新定居者從1級開始。	新定居者由1級開始。	새 정착민은 레벨 1부터 시작합니다.
+Upgrade housing to recruit.	升级住房以招募。	Wohnraum zum Rekrutieren ausbauen.	Mejora el alojamiento para reclutar.	Agrandissez le logement pour recruter.	Улучшите жильё для найма.	升級住房以招募。	升級住房以招募。	고용하려면 주거 시설을 강화하세요.
+RECOVERING	恢复中	ERHOLT SICH	RECUPERÁNDOSE	EN RÉTABLISSEMENT	ВОССТАНОВЛЕНИЕ	恢復中	康復中	회복 중
+Settler recovering	定居者正在恢复	Siedler erholt sich	Colono recuperándose	Colon en rétablissement	Поселенец восстанавливается	定居者正在恢復	定居者正在康復	정착민 회복 중
+No available attack force	没有可用的攻击部队	Keine Angriffstruppe verfügbar	No hay fuerza de ataque disponible	Aucune force d’attaque disponible	Нет доступных сил атаки	沒有可用的攻擊部隊	沒有可用的攻擊部隊	공격 가능한 병력이 없습니다
+Conquest failed	占领失败	Eroberung gescheitert	Conquista fallida	Conquête échouée	Захват не удался	佔領失敗	佔領失敗	점령 실패
+CAPTURE CHANCE	占领概率	EROBERUNGSCHANCE	PROBABILIDAD DE CAPTURA	CHANCE DE CONQUÊTE	ШАНС ЗАХВАТА	佔領機率	佔領機率	점령 확률
+REWARD FOOD / WATER	奖励 食物 / 水	BELOHNUNG NAHRUNG / WASSER	RECOMPENSA COMIDA / AGUA	RÉCOMPENSE NOURRITURE / EAU	НАГРАДА ЕДА / ВОДА	獎勵 食物 / 水	獎勵 食物 / 水	보상 식량 / 물
+RISK: SUPPLIES AND INJURY	风险：物资损失及受伤	RISIKO: VORRÄTE UND VERLETZUNG	RIESGO: SUMINISTROS Y HERIDAS	RISQUE : VIVRES ET BLESSURES	РИСК: ЗАПАСЫ И РАНЕНИЯ	風險：物資損失及受傷	風險：物資損失及受傷	위험: 물자 손실 및 부상
+SUPPLY INCOME / 3 MIN	物资收入 / 3分钟	VORRÄTE / 3 MIN	SUMINISTROS / 3 MIN	VIVRES / 3 MIN	ПРИПАСЫ / 3 МИН	物資收入 / 3分鐘	物資收入 / 3分鐘	물자 수입 / 3분
+SUPPLY INCOME	物资收入	VORRÄTE	SUMINISTROS	VIVRES	ПРИПАСЫ	物資收入	物資收入	물자 수입
+HOLDINGS	领地	GEBIETE	TERRITORIOS	TERRITOIRES	ВЛАДЕНИЯ	領地	領地	보유 영토
+WINS / FAILURES	胜利 / 失败	SIEGE / NIEDERLAGEN	VICTORIAS / DERROTAS	VICTOIRES / ÉCHECS	ПОБЕДЫ / ПОРАЖЕНИЯ	勝利 / 失敗	勝利 / 失敗	승리 / 실패
+TERRITORIES LOST	失去的领地	VERLORENE GEBIETE	TERRITORIOS PERDIDOS	TERRITOIRES PERDUS	ПОТЕРЯННЫЕ ТЕРРИТОРИИ	失去的領地	失去的領地	상실 영토
+ALLIED TRADE BONUS	盟友贸易加成	ALLIANZ-HANDELSBONUS	BONO COMERCIAL ALIADO	BONUS COMMERCIAL ALLIÉ	СОЮЗНЫЙ ТОРГОВЫЙ БОНУС	盟友貿易加成	盟友貿易加成	동맹 교역 보너스
+HOSTILE RAID RISK	敌对袭击风险	FEINDLICHES ANGRIFFSRISIKO	RIESGO DE INCURSIÓN ENEMIGA	RISQUE DE RAID HOSTILE	РИСК ВРАЖЕСКОГО НАБЕГА	敵對襲擊風險	敵對襲擊風險	적대 세력 습격 위험
+NEUTRAL RELATIONS	中立关系	NEUTRALE BEZIEHUNGEN	RELACIONES NEUTRALES	RELATIONS NEUTRES	НЕЙТРАЛЬНЫЕ ОТНОШЕНИЯ	中立關係	中立關係	중립 관계
