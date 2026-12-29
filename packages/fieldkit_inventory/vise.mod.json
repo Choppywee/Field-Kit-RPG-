@@ -1,0 +1,15 @@
+{
+  "schema": "vise.mod.v1",
+  "id": "fieldkit_inventory",
+  "name": "FieldKit Inventory",
+  "version": "2.3.0",
+  "entry": "scripts/fieldkit_inventory.luau",
+  "load_order": 0,
+  "plugins": [
+    "plugins/fieldkit-audio.asi",
+    "plugins/fieldkit-locker.asi",
+    "plugins/fieldkit-music.asi",
+    "plugins/fieldkit-progress.asi",
+    "plugins/fieldkit-view.asi"
+  ]
+}
