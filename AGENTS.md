@@ -1,5 +1,0 @@
-Preserve FieldKit branding, existing identifiers, character isolation and installer layout. Establish baseline results, inspect the affected modules, test targeted changes, then run the unified suite and verify the regenerated payload manifest. Never infer native signatures or report simulation as in-game validation. Keep release notes and known limitations current.
-
-For 1.0, use the existing Fractured coordinator, protected loot ledger and single encounter spawn queue. Keep the profile lock scoped to verified Outbreak gameplay; never change baseline score or condition for a chosen tier. Preserve the pre-update save for rollback.
-
-For VISE 1.0 compatibility, preserve package id fieldkit_inventory and shared item-image path. Keep ALL artwork shared: package TOTAL file count must be <=256 (with optional local soundtrack headroom); retain exact installer ownership checks and never ship user MP3 files. Package assembly belongs to tools/build_vise_package.py; use the packaged regression harness for the staged artifact.
