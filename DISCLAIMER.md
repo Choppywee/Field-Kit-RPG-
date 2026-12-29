@@ -1,0 +1,2 @@
+# Disclaimer
+FieldKit is an unofficial modification project. All third-party trademarks and intellectual property remain with their respective owners. This source snapshot does not include the base game, runner binaries, compiled plugins or runtime media. Third-party notices and applicable licenses are retained in docs/. Redistribution permission for artwork and audio in the private installation archive is unverified. Do not publish that archive until cleared or replaced and retested.
