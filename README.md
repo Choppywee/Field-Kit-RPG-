@@ -1,5 +1,8 @@
 # FIELDKIT — RPG & Survival Overhaul
 
+<img width="1200" height="675" alt="COVER" src="https://github.com/user-attachments/assets/140b2069-56de-4c64-8c0e-d93afc3a9540" />
+
+
 **Loot. Evolve. Survive. Rewrite the rules.**
 
 Current development version: **2.3.0**.
