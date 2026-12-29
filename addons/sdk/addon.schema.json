@@ -1,0 +1,294 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FieldKit local add-on v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "id",
+    "version",
+    "name",
+    "description",
+    "recipes"
+  ],
+  "properties": {
+    "schema": {
+      "const": "fieldkit.addon.v1"
+    },
+    "id": {
+      "$ref": "#/$defs/id"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]{1,4}\\.[0-9]{1,4}\\.[0-9]{1,4}$"
+    },
+    "name": {
+      "$ref": "#/$defs/localizedName"
+    },
+    "description": {
+      "$ref": "#/$defs/localizedDescription"
+    },
+    "recipes": {
+      "type": "array",
+      "maxItems": 4,
+      "items": {
+        "$ref": "#/$defs/recipe"
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]{0,47}$",
+      "not": {
+        "enum": [
+          "fieldkit",
+          "fieldkit_inventory",
+          "vise"
+        ]
+      }
+    },
+    "localizedName": {
+      "type": "object",
+      "required": [
+        "en",
+        "zh-CN",
+        "de",
+        "es",
+        "fr",
+        "ru",
+        "zh-TW",
+        "zh-HK"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "$ref": "#/$defs/short"
+        },
+        "zh-CN": {
+          "$ref": "#/$defs/short"
+        },
+        "de": {
+          "$ref": "#/$defs/short"
+        },
+        "es": {
+          "$ref": "#/$defs/short"
+        },
+        "fr": {
+          "$ref": "#/$defs/short"
+        },
+        "ru": {
+          "$ref": "#/$defs/short"
+        },
+        "zh-TW": {
+          "$ref": "#/$defs/short"
+        },
+        "zh-HK": {
+          "$ref": "#/$defs/short"
+        },
+        "ko-KR": {
+          "$ref": "#/$defs/short"
+        }
+      }
+    },
+    "localizedDescription": {
+      "type": "object",
+      "required": [
+        "en",
+        "zh-CN",
+        "de",
+        "es",
+        "fr",
+        "ru",
+        "zh-TW",
+        "zh-HK"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "$ref": "#/$defs/long"
+        },
+        "zh-CN": {
+          "$ref": "#/$defs/long"
+        },
+        "de": {
+          "$ref": "#/$defs/long"
+        },
+        "es": {
+          "$ref": "#/$defs/long"
+        },
+        "fr": {
+          "$ref": "#/$defs/long"
+        },
+        "ru": {
+          "$ref": "#/$defs/long"
+        },
+        "zh-TW": {
+          "$ref": "#/$defs/long"
+        },
+        "zh-HK": {
+          "$ref": "#/$defs/long"
+        },
+        "ko-KR": {
+          "$ref": "#/$defs/long"
+        }
+      }
+    },
+    "short": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 44
+    },
+    "long": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "supply": {
+      "enum": [
+        "ration",
+        "snack",
+        "water",
+        "bandage",
+        "medkit",
+        "battery",
+        "tourniquet",
+        "ammo_cache"
+      ]
+    },
+    "recipe": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "inputs",
+        "output"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "$ref": "#/$defs/localizedName"
+        },
+        "inputs": {
+          "type": "object",
+          "minProperties": 1,
+          "maxProperties": 3,
+          "propertyNames": {
+            "$ref": "#/$defs/supply"
+          },
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10
+          }
+        },
+        "output": {
+          "type": "object",
+          "minProperties": 1,
+          "maxProperties": 1,
+          "propertyNames": {
+            "enum": [
+              "ration",
+              "snack",
+              "water",
+              "bandage",
+              "medkit",
+              "battery",
+              "tourniquet",
+              "ammo_cache",
+              "food",
+              "seeds",
+              "fertilizer",
+              "farm_water",
+              "animal_feed"
+            ]
+          },
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          }
+        },
+        "destination": {
+          "enum": [
+            "settlement",
+            "farm"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "destination"
+            ],
+            "properties": {
+              "destination": {
+                "const": "farm"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "output": {
+                "propertyNames": {
+                  "enum": [
+                    "seeds",
+                    "fertilizer",
+                    "farm_water",
+                    "animal_feed"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "destination"
+            ],
+            "properties": {
+              "destination": {
+                "const": "settlement"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "output": {
+                "propertyNames": {
+                  "enum": [
+                    "food",
+                    "water"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "not": {
+              "required": [
+                "destination"
+              ]
+            }
+          },
+          "then": {
+            "properties": {
+              "output": {
+                "propertyNames": {
+                  "$ref": "#/$defs/supply"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

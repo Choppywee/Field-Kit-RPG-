@@ -1,0 +1,92 @@
+{
+  "schema": "fieldkit.addon.v1",
+  "id": "example.settlement_support",
+  "version": "1.0.0",
+  "name": {
+    "en": "SETTLEMENT SUPPORT",
+    "zh-CN": "定居点支持",
+    "de": "SIEDLUNGSVERSORGUNG",
+    "es": "APOYO AL ASENTAMIENTO",
+    "fr": "SOUTIEN AU REFUGE",
+    "ru": "ПОДДЕРЖКА ПОСЕЛЕНИЯ",
+    "zh-TW": "定居點支援",
+    "zh-HK": "定居點支援",
+    "ko-KR": "정착지 지원"
+  },
+  "description": {
+    "en": "FARM SUPPLIES",
+    "zh-CN": "农场物资",
+    "de": "FARMBEDARF",
+    "es": "SUMINISTROS AGRÍCOLAS",
+    "fr": "FOURNITURES AGRICOLES",
+    "ru": "ПРИПАСЫ ФЕРМЫ",
+    "zh-TW": "農場物資",
+    "zh-HK": "農場物資",
+    "ko-KR": "농장 물자"
+  },
+  "recipes": [
+    {
+      "id": "delivery",
+      "name": {
+        "en": "REWARD FOOD / WATER",
+        "zh-CN": "奖励 食物 / 水",
+        "de": "BELOHNUNG NAHRUNG / WASSER",
+        "es": "RECOMPENSA COMIDA / AGUA",
+        "fr": "RÉCOMPENSE NOURRITURE / EAU",
+        "ru": "НАГРАДА ЕДА / ВОДА",
+        "zh-TW": "獎勵 食物 / 水",
+        "zh-HK": "獎勵 食物 / 水",
+        "ko-KR": "보상 식량 / 물"
+      },
+      "inputs": {
+        "ration": 3
+      },
+      "output": {
+        "food": 2
+      },
+      "destination": "settlement"
+    },
+    {
+      "id": "water",
+      "name": {
+        "en": "FARM WATER",
+        "zh-CN": "农场用水",
+        "de": "FARMWASSER",
+        "es": "AGUA DE GRANJA",
+        "fr": "EAU DE FERME",
+        "ru": "ВОДА ФЕРМЫ",
+        "zh-TW": "農場用水",
+        "zh-HK": "農場用水",
+        "ko-KR": "농업용수"
+      },
+      "inputs": {
+        "water": 3
+      },
+      "output": {
+        "farm_water": 2
+      },
+      "destination": "farm"
+    },
+    {
+      "id": "animal_feed",
+      "name": {
+        "en": "ANIMAL FEED",
+        "zh-CN": "动物饲料",
+        "de": "TIERFUTTER",
+        "es": "PIENSO",
+        "fr": "ALIMENTS ANIMAUX",
+        "ru": "КОРМ",
+        "zh-TW": "動物飼料",
+        "zh-HK": "牲畜飼料",
+        "ko-KR": "가축 사료"
+      },
+      "inputs": {
+        "ration": 3
+      },
+      "output": {
+        "animal_feed": 2
+      },
+      "destination": "farm"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": "fieldkit.addon.v1",
+  "id": "fieldkit.supply_workshop",
+  "version": "1.0.0",
+  "name": {
+    "en": "Supply Workshop",
+    "zh-CN": "物资工坊",
+    "de": "Versorgungswerkstatt",
+    "es": "Taller de suministros",
+    "fr": "Atelier de fournitures",
+    "ru": "Мастерская припасов",
+    "zh-TW": "物資工坊",
+    "zh-HK": "物資工場",
+    "ko-KR": "보급품 작업장"
+  },
+  "description": {
+    "en": "Combine existing supplies into emergency kits.",
+    "zh-CN": "将现有物资组合成急救包。",
+    "de": "Vorräte zu Notfallsets kombinieren.",
+    "es": "Combina suministros para kits de emergencia.",
+    "fr": "Combinez les fournitures en kits de secours.",
+    "ru": "Объединяйте припасы в аптечки.",
+    "zh-TW": "將現有物資組合成急救包。",
+    "zh-HK": "將現有物資組合成急救包。",
+    "ko-KR": "기존 보급품을 조합하여 응급 키트를 제작합니다."
+  },
+  "recipes": [
+    {
+      "id": "first_aid",
+      "name": {
+        "en": "Assemble first aid kit",
+        "zh-CN": "制作急救包",
+        "de": "Erste-Hilfe-Set herstellen",
+        "es": "Preparar botiquín",
+        "fr": "Assembler une trousse de secours",
+        "ru": "Собрать аптечку",
+        "zh-TW": "製作急救包",
+        "zh-HK": "製作急救包",
+        "ko-KR": "구급상자 제작"
+      },
+      "inputs": {
+        "bandage": 3,
+        "water": 1
+      },
+      "output": {
+        "medkit": 1
+      }
+    }
+  ]
+}
