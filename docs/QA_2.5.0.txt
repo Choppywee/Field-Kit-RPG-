@@ -1,0 +1,282 @@
+PASS backpack model: serialization, validation, capacity, exact transfer, reservation
+PASS state model: assignment, compatibility, swapping, clearing, loss
+PASS 1.5.5 phone input isolation: idle, UI close, native phone priority, overlapping shortcuts, native phone overlay ownership and placement
+PASS F6 soundtrack page, volume slider and restore defaults
+PASS modern talent tree rendered through main UI
+PASS actual Building tab navigation and idle without object pool access
+PASS Party keyboard/controller shortcut, both chord orders, held debounce, direct tab switching
+PASS shop crash regression: unnamed catalog throwable displays fallback name; all 10 filters keep FieldKit enabled
+PASS unified host: legacy shortcuts, sixteen actual page renderers, keyboard/controller cycling, local filters/settings, search/context, retired pause entry, unsafe transition, combat damage access, master toggle and 48 viewport/page combinations
+PASS open-menu equip: carried and actual stock-trunk alias, repeated confirm suppression, input protection, bridge refusal/lost acknowledgment, intentional close/reopen, explicit cancellation and unsafe state cancellation
+PASS F6 held-key debounce, L1/R1 + Triangle both orders, wanted-only inventory, damage/equip and temporary movement queue
+PASS pet priority: paused horde/response/aviation jobs unblocked; existing unit tables and balance preserved
+PASS pet protection default, controller and mouse toggle, readback refusal and retry
+PASS pet care, cooldown, separate persistent karma rewards
+PASS pet tab: icons/catalog, confirmed purchase, level/training, passive damage, follow, recall/redeploy, confirmed death, abandonment, refusal/refund, per-character persistence
+PASS 2.3.0 actual controller key clone/revoke/use, navigation cancellation, debit/refund/save and 27 localized garage viewport combinations
+PASS Garage: live vehicle identity/discovery, stats/images, repair/wash/reinforced tyres, tuning +/-, lock/engine and safe restoration
+PASS owned law recruit relationship assignment, hostile task correction and wanted isolation
+PASS 2.4.1 party: manual priority during background load, tracked arrival queue, duplicate refusal and cancellation without debit
+PASS 2.3.2 party: exact tracked relocated pre-grouped actor registers, pays once, appears in left roster, remains friendly and protected
+PASS 2.3.1 party: all tiers friendly and registered, trainer continuity, peer hostility, uncertain ownership/model and exact reclaim, displaced tracked spawn, decoy isolation, delayed loyalty, refusal, save refund and no legacy retry
+PASS direct recruits: civilian/police/military pricing, spawn in open tab, ownership, storage and refusal
+PASS loading artwork integrated in HUD and persisted control center
+PASS controller bind capture and remapped party shortcut; retired pause bridge absent
+PASS purchased ammo fallback, reserve-safe failure, deposit/withdraw, ammo and supply drop/recovery, BUCK ME capacity upgrades and refund, shared main/phone clothing and weapon unlocks, persistence
+PASS multi-weapon and wardrobe selection: owned carried/locker guns, scroll/controller, exact ranks and effects, stale ownership refusal, unworn base-kit selection, variant deduplication, fixed backpack, shared Lab purchases and reload
+PASS auto ammo: Kozlov OH purchase, shared native inventory readback, separate rifle family, full cap overflow, existing reserve, locker wait, magazine fallback, missing capacity, no replay, manual deposit/drop
+PASS 1.8 stash: unique firearm metadata retained and sale/drop blocked until withdrawal
+PASS automatic trade, no grant, manual drop exclusion after save
+PASS loot: 2–3 zombie cadence, guaranteed ammo, dedup, ordinary hostile, radius, save schema, rank isolation, native refusal, exact ownership, no duplicate grant, registration restore, cache rotation
+PASS actual main: hostile death independent of XP, Pack recovery weapon tile, native registration/grant, owned readback
+PASS equipment: armor/weapon level 10000, 50-rank rarity, 270/300 talents, 2000 milestone stacks, exact debit, free restoration, isolated ledgers, native HP/resistance/damage/accuracy, XP scaling, comparison sheets and both Codex views
+PASS store: death fallback, probability, markers, trade, sale, shared pools, direct delivery, custom, refusal, refill all, ascension and persistence
+PASS paged pack: full legacy migration, actual loot callback, reload, interrupted writes and missing pages
+PASS Good karma extraction, alignment change refusal, Angelic ascension, active Focus and stamina
+PASS aura, thorns, regen, corpse glow priority and cleanup
+PASS Codex detail renders 951
+PASS Back Story: exact text coverage, all chapters, bounded scrolling, chapter jumps, section order and retained read position
+PASS artifact integration: native 1.45 run rate and restore, fourfold XP, +500 kg capacity
+PASS Fractured config, presets, corruption bounds, snapshot and mutations
+PASS Fractured exact loot, rarity, persistent protection, count-once, trade integration
+PASS native hunt boss toggle and support exclusion
+PASS Fractured coordinator confirmed death, failed save retry, frozen rewards, cooldown, XP and reload
+PASS Outbreak enemy relationship, writable output buffer, verified group hash, failure guard and reversible story partner flag
+PASS Outbreak profile lock exact character score/condition, opt-out, save scope, readback
+PASS build placement, undo, shelter boundaries and procedural navigation
+PASS shelter guard deployment, containment, target, dismissal and cancellation
+PASS Finance BUCK ME orders, fractional crypto, liquidation, rollback, chart and day
+PASS advanced medical HUD: independent opt-in, compact anatomical art and active status
+PASS advanced medical: random injury, balanced damage, heavy/light bleed, lost limb, fracture, treatments, save validation, DOT, native health, rollback and opt-in
+PASS garage registry: confirmation, tracked ownership, two tiers, affordability/refusal, verified live/last-known markers, save reload, rebind and deregistration
+PASS 2.3.0 clone: account-bound two-step payment, refusal/cancellation, idempotence, migration/corruption, reload, range/driver/plate guards, native readback, offline revoke
+PASS 2.3.0 fleet churn: 260 vehicle observations, 128 row cap and current identity retained
+PASS 2.3.0 persisted key recovery: menu-only, 5-second throttle, 64-pool cap, ambiguity rejection, exact relink/unlock and unavailable SDK fallback
+PASS LAZARUS: 50 ranks, material drops, pickup, bounded costs, all modifiers, rollback, persistence, isolation, artifact composition and fracture resistance
+PASS LAZARUS main UI: controller routing, confirmed unlock, active modifier, boss drop integration and reload
+PASS expanded medicine: blood, local infection, organ damage, burn, concussion, prosthetic, regeneration, progression, all drug mappings and rare rewards
+PASS paid recovery pink card visible with expanded medical on and off
+PASS running/strain guard and paid recovery: no false wounds, genuine moving hit, payment confirmation, refusal, rollback, full restoration and preservation
+PASS weapon shop transaction: exact debit, duplicate guard, readback, explicit refusal, delayed timeout refund and character isolation
+PASS 1.5.4 Medical four-direction selection, separate body region focus, sparse grid and no navigation purchase
+PASS complete Medical treatment grid: all 16 labels visible, exact regional treatment, no unnecessary consumption, timed pain relief, surgical/blood/prosthetic/regeneration/upgrade actions, paid shortcut and confirmation
+PASS actual Shop and Medical UI: native delivery, payment refusal, inventory drug, paid recovery and save reload
+PASS implants: 40 distinct models, all purchase and upgrades through 1000, tier exclusivity, disabled retention, exact max modifiers, caps and save validation
+PASS actual implant UI and Shop: purchase confirmation, BuckMe payment, upgrades, research integration, shop filter and restart
+PASS legendary cardiac implant + live Character stat purchase: correct aggregate maximum, native HP reset recovery, genuine damage still closes UI
+PASS protected story Outbreak selection follows eight-row viewport, wraps, keyboard/controller and read-only configuration
+PASS mission protected UI: keyboard/controller entry, main tabs, F6 settings browsing, isolated mission controls and no other actions
+PASS safe story Medical: navigation isolation, controller bandage, paid two-step recovery
+PASS cutscene protected UI: vehicle and falling bypass for viewing, F6/controller, safe teardown and normal reopening
+PASS existing live-mission opt-in and free-roam menu behavior retained
+PASS Contracts: all ten objective handlers, actual pack transactions, confirmed attribution, survivor escort, faction claim, convoy travel, exact cash and no repeat
+PASS Contracts: legacy migration, five-active cap, save/receipt reservation, credit refusal, uncertainty across reload, corruption rejection and disabled preservation
+PASS Contracts actual main tab: controller accept, inventory turn-in, BUCK ME cash payment, persistence after reload
+PASS radiation: opt-in, outdoors/shelter/unknown probes, filter depletion and partial protection, medication, save migration/validation, pause, failure and weather ownership
+PASS VISE 1.2 native loaded-weather selection, severe toggle, binary-verified fallback and no fake fullscreen overlay
+PASS localized header: 20 tabs, nine language width budgets and unique category colors
+PASS 1.5.4 generator: saved tank, fill single/all, capacity, ingredient/refill rollback, old active jobs, actual rendering states and paging
+PASS 1.5.3 hideout: 28 facilities, all 84 level prerequisites, every recipe, cash quotes, atomic input/fuel, full-pack retention, save refusal and reload, solar and capacity
+PASS 1.5.3 expeditions: ten assignments, actor departure, intel speed, return, real unique trade weapons, exact cash, refused and uncertain receipts, repeatability and rarity
+PASS 1.5.4 actual Hideout: purchased fuel, built room, page rendering, controller insertion, saved batch
+PASS 1.5.4 vendor back: controller and keyboard, preserve selected vendor, priest and close
+PASS 1.5.3 vendors: nine portraits, specialist filter, priest routing, per-character reputation, rank sale benefit, save validation
+PASS Industry: 37 recipe inputs/outputs, blueprints, fuel reservation, restart, full backpack, GPU and confirmed Buck Me mining
+PASS GPU registry: 11 unique models, old active cycle, exact typed transfer, capacity, malformed save, hash, fuel, confirmed payout, no repeat, 28 station tables
+PASS battery Power Grid UI purchase, charge, persisted bank and source switch
+PASS GPU shop: all 11 real simulated vendor transactions, exact payment, mining UI, controller workshop entry, station return
+PASS paid generator refill: controller and keyboard across base, Power Grid and Bitcoin Farm; exact wallet debit, bank isolation, save rollback, full tank guard, preserved backpack, subsequent production
+PASS Power grid: full 62025 W peak fits 75000 W, accurate facility totals, paused and ready jobs, no master-off draw, atomic capacity checks, isolated bounded history
+PASS paid refill quotes: existing item price, discount, changing tank/price re-confirmation, invalid price and unbuilt/full tank guards
+PASS outbreak intelligence: finite conserved model, persistence, actual faction claims and losses, death dedupe, calibration, four views
+PASS character critical: actual readback, base and progression formula, caps, source timing, refusal, nonlethal and menu guards
+PASS powered movement: native normal jump one-shot, repeated jump and passive armor in menu
+PASS flight: per-kit ownership, native collision sweep, lift and release
+PASS character detail UI: all five pages, actual values, equipped talents, controller input and bounded layout
+PASS split health caps and Focus: entity fallback, full/injured HP, restoration, rejected writes, throttling, zero/locked/unknown/unavailable Focus
+PASS battery ledger: ten slot cap, charge conservation, malformed save rejection, batch/recipe/mining, menu reservation pause, final payout, backup switch
+PASS actual keyboard/controller Settings clear-all rows, two-step confirmation and persistence
+PASS faction Outbreak integration: classified safe ambient humans, hostile player targeting, rival targeting, protected NPC and recruit guard, scoped disable, confirmed death scan and once-only standing
+PASS radiation NPC lifecycle: actual ambient classification, bounded duplicate-free pulses, protected actors, damage attribution, no reward or reanimation after toggle
+PASS 1.8 companion damage ownership: toggle, readback, unrelated actors and restoration on dismissal
+Party runtime: healthy-only hire, ownership confirmation, pricing, follow/combat, upgrade, dismiss and fallen assertions passed
+PASS 0.9.6 emergency response: ambient dispatch, player vehicle exclusion, nearby fire suppression, checkpoint halt, native create/crew confirmation, reset
+PASS backpack model: serialization, validation, capacity, exact transfer, reservation
+PASS state model: assignment, compatibility, swapping, clearing, loss
+PASS Midnight navigation, rename, NVG and native gear shop, refused streaming
+PASS Loadout switch, native green vision on/off, six-zone armor restoration and removal
+PASS actual Shop respirator purchase, inventory equip, saved independent slot and filter status
+PASS character persistence, storage rollback, duplicate prevention and green filter fallback
+PASS named gear and jewelry purchases, save reload and resistance
+PASS footwear and jewelry: unique gear IDs, vendor routing, set thresholds, save ownership and scoped falling state
+PASS 160 unique additions, stack bounds, storage, save, withdrawal, consumption ledger, effect expiry and drops
+PASS fresh vs existing settings, three chaos profiles and persistent custom save
+PASS blueprint relative rotation, storage exclusion, failed-save rollback
+PASS walking in placement, protected menu axes, suppressed combat, duplicate key migration
+PASS 160 shop orders x2, actual simulated wallet debit, pack delivery, use, cooldown refusal and reuse
+PASS camera ownership, release and restore
+PASS simulated camera opt-in, vehicle handoff, relative offsets, cutscene teardown
+PASS character base save, backup, switch, shelter label, marker state, occupied box protection
+PASS FieldKit camera request and VISE confirmation callbacks
+PASS Bodycam settings controller input and saved desired mode
+PASS Bodycam profiles applied through controller settings
+PASS controller access to camera, construction and Outbreak preset menus
+PASS grip ascent, hold, descent, ledge clearance, air and ragdoll guards
+PASS old finance import, actual backpack codec across generations, readback rollback, character isolation, old stats and language keys
+PASS safe Building entry, no automatic object-pool query, explicit nearest prop, stale handle rejection, throttle and placement compatibility
+PASS timed effects across saves, named armor cache, pickup range and duplicate guard
+PASS native mock running, speed cleanup, lateral grip, measured stamina, hold, exhaustion and opt-out
+PASS installer language: nine choices, override once, keep settings, invalid request, reapply
+PASS karma round trip and alignment thresholds, helmet cap, Russian/Chinese Unicode clipping
+PASS main recovery wiring: actual artifact instance native heal and persisted cooldown; Last Stand uses VISE clock without changing duration
+PASS actual settings language selector: keyboard and controller left/right, saved independent locale choices
+PASS QA: combined Hideout, artifact and talent capacity reload, reserved deposit completion, invalid capacity rejection, live limits
+PASS QA: 356 deterministic malformed/truncated save cases, accepted-state roundtrip, invalid settings and nonfinite numeric guards
+PASS 2.5.0: twelve armor entitlements, vendor route, refund, no duplicate, set thresholds, character isolation, deterministic five Mythic powers, save roundtrip, ascension, settings gate, recovery fallback, 81 rendered locale/viewport combinations
+PASS 1.8 bank: exact wallet/BUCK ME debit-credit, three FX wallets, sale, day rollover, persisted receipts, rollback, refusal without debit
+PASS 1.8 settlement: five starting settlers, all six factions, 40 locations, housing growth, expeditions, attack and defense, territorial war, character save and malformed rows
+PASS 1.8 stash: separate capacity, exact partial stack moves, ammo persistence, invalid quantities and limit refusal
+PASS 1.8 long fall: missing native falling flag, high descent, speed cap, landing grace, disable and original damage flag
+PASS 1.8 actual main render/input: ATM, existing finance, four settlement pages and Party companion protection switch
+PASS 1.8.1 eight languages: bank/settlement/companion/expedition exact and dynamic localized labels, preserved variables, width, raster refusal glyph fallback and preference migration
+PASS 1.8.1 actual shared UI mock: 72 page/language render combinations, localized raster path and no menu closure
+PASS Karma HUD settings toggle, persistence, render suppression and progression preservation
+PASS settler armament: per-settler quote, account changes, wallet/BUCK ME, no repeat charge, payment/save refusal, cache and no-cache paths, deployment, training and serialized armed state
+PASS eight-language settler armament labels, dynamic account/purchase templates and action-tile width budgets
+PASS actual Settlers UI: visible purchase row, action tiles, keyboard wallet purchase, controller bank purchase, quote cancel on close and no charge before confirmation
+PASS 1.9 farm model: 72 slots, separate catalogs, care, irrigation, feed, automatic harvest, breeding, assignment cap, deployment pause, scarcity, full stash, copy isolation, legacy migration, corruption and persistence
+PASS 1.9 actual Farm UI: keyboard tab wrap, controller plot traversal and assignment, confirmed Wallet/BUCK ME buys, failed-save refund, menu-close cancellation, settlement tick, 27 locale/viewports with 84 in-bounds art draws
+PASS 2.1.1 farm stock model: capacity, exact prices, farm-first use, growth bonuses, bounded priority order, deployed pause, copy isolation, legacy save, strict record validation and independent account
+PASS 2.1.1 actual farm supplies UI: controller entry/quantity/purchase/account/back/toggle, keyboard threshold, exact bank refund, independent payment, active tick order and persistence; 27 localized viewports
+PASS 2.2.0 campaign model: bounded aligned capture odds, wins and injuries, supply rewards, recovery, recapture protection, passive trade, actual hostile takeover, legacy records, corrupt data and housing caps
+PASS 2.2.0 actual controller hire, save/refund refusal, territory confirmation and rollback, faction connection, 19 persisted tab switches and Settings recovery, nine locales / 27 viewports
+PASS 2.2.1 no-force chance, displayed/resolved distributed defense, recovering/manual care status, saturated tick rollover, invalid territory loss refusal
+PASS 2.2.1 no idle pack copies (600 frames), quote invalidation on unavailable state, cancellation, pre-debit save-capacity refusal, account-bound upgrade confirmation
+PASS 2.2.1 stress: 8640 settlement/farm ticks, 1340 deterministic conquests, 720 serialized reloads, 100 settlers and 72 plots per world; peak 8904 bytes
+PASS 2.2.1 campaign corruption: 12 malformed header/claim/injury and inconsistent deployment records rejected without exception
+PASS 2.2.1 actual controller facility quote canceled on close/tab switch; 0% force refusal and recovering worker rendered; 135 actual nine-locale/three-viewport page combinations
+PASS 2.2.1 512 tab visibility combinations, bidirectional wraparound, all-hidden Settings recovery and localized header bounds
+PASS 2.3.2 casino model: slots, lottery, roulette, blackjack, ace scoring, both accounts, persistence, save refusal, cash refusal, exact pending receipt, no replay, uncertain receipt lock, invalid record and legacy save
+PASS 2.3.2 casino actual Finance navigation, controller account/buy-in, confirmation, exact BUCK ME settlement, saved ledger, bank and stocks preserved
+PASS 2.4.0 prestige model: 40-site gate, archived record, preserved base/farms/injuries, scaled repeatable reset, capped tribute, 35 campaigns, bounded history, corrupt save refusal, one-pass faction counts
+PASS 2.4.0 farm auto assign: crops and pens, least load, stable ties, unavailable/injured exclusion, existing worker retained, six-plot cap and persistent assignment
+PASS 2.4.0 actual UI: controller prestige gate, cancel, failed save, successful map reset, archive, crop shortcut and pen action, save refusal, nine locales and 27 viewports
+PASS 2.4.1 settlers: persistent identities and legacy migration, partnership and birth, protected children, adult aging, farm release, stable replacement, corruption rejection, deterministic battle wins/losses/wounds/deaths, scarcity ailments
+PASS 2.4.1 actual UI: four-way territory D-pad, adult and infant detail, guarded child deployment and nine locale labels
+PASS 2.4.2 defense model: connected path, builds/upgrade prices, road/cap guards, four distinct capabilities, pause, five waves/98 enemies, deterministic win and defeat, bounded effects, once-only rewards and validated save migration
+PASS 2.4.2 actual UI: base tab, controller start/build/selection/launch/pause, background freeze, real animated battle trace, save refusal and retry, single payout, nine locales/27 viewports
+PASS 2.0.1 shared add-on toggles: green right/red left, eight locales, persisted state, failed save, pending/confirmation/refusal/conflict and action rows
+PASS 2.0 add-on runtime: default-off, persistence/refusal, exact confirmed recipe, no mutation on failure, bounded discovery, spoof/stale receipt rejection, conflict isolation and external UI handoff
+PASS 2.0 actual Add-ons UI: 14th settings tab, controller activation, exact recipe confirmation, close cancellation, 27 locale/viewport combinations and bitmap fallback
+PASS 2.1 Korean dictionary: 2162 entries, dynamic number preservation, glyph-independent rendering, width fitting and nine persisted language IDs
+PASS 2.2.0 add-on destinations: strict allowlist, batch cap, no missing colony grant, exact all-or-none delivery, full farm refusal, legacy recipe compatibility, persistent stock
+PASS 2.2.0 actual Add-ons batch controller input and exact confirmed transaction
+PASS 2.2.1 malformed add-on fields, invalid UTF-8, sparse metadata, false destination/batch, all duplicate IDs quarantined and injected craft error isolated
+PASS horde: alternate model validation, queue arbitration, arrival confirmation, scan merge, safe zones, zero population, cap and cleanup
+PASS Street Thrash: exact hash, pre-validation fallback, dedicated trial, toggle cancellation, verified non-human arcade ped
+PASS arcade population cap: three confirmed arcade recruits, ordinary horde still loads
+PASS Street Thrash: nearby exact model correlation and creator mission ownership release, existing mission ped protected
+PASS spawn distance: 65m slider, nav point constraint, moved player cancels before create
+PASS Fractured horde bridge: independent request, validated spawn and exact actor tag
+PASS VISE 1.0 tracked horde: exact actor without proximity scan, decoy ignored, request released once
+PASS VISE tracked creation: refusal, pending, exact result, failure, once-only release, legacy fallback
+PASS Fracture map: own marker only, no duplicate, toggle cleanup, explicit cleanup
+PASS native boss blip attachment, duplicate guard, cleanup and missing API
+PASS VISE pool fallback: freshness, proximity, throttling, oversized snapshot refused, bridge recovery
+PASS VISE ped-pool pressure guard: throttled native reads, saturation, recovery and older-runner fallback
+PASS music start, radio off/on, simultaneous sources, hysteresis, zone persistence, file error, stop
+PASS pet ownership guards, native refusal, original immunity, restore retry, suspend and bind migration
+PASS Leonida Wilds: 100 distinct IDs, tier counts, configurable chances, shared persistence, rollback, duplicates, navigation and hidden/revealed art
+PASS card tick: native coordinate tuple, marker projection, disable and 3m pickup
+PASS artifacts: 28 distinct IDs, rarity pools, configurable odds, rollback, per-character single slot, persistence, Tomas +45%, regen, kill heal, persistent rescue cooldown, gallery and invalid ledger
+PASS emergency artifact healing without os: VISE Unix clock, exact thresholds, both cooldowns, character isolation, legacy deadline, restart, unequip bypass prevention, clock/save/native refusals, verified success, conservative rollback, disabled/dead guard
+PASS factions: six factions, locked infected hostility, symmetric rivalries, stable randomized affiliation, verified attributed kills and witness dedup, save rollback, character isolation, sustained territory capture, persistence, disable and corrupt-ledger protection
+PASS faction warfare: diplomacy migration, symmetric persistent dynamic wars, contested sectors, confirmed casualties and deduplication, locked rivals, ceasefire, character isolation, save rollback, disable, corrupt diplomacy protection
+PASS Bodycam chest rig: default disabled, verified bone mount, lag, live FOV, timestamp/optics, aim/menu/vehicle/mission teardown, reset
+PASS Bodycam VISE FPS ownership: confirmed activation, external FPS preserved, mission suspend, restored prior view
+PASS Bodycam fallbacks, partial failure, uncertain readback, bounded retry, disabled overhead, angle wrapping, UTC, and settings migration
+PASS Bodycam 1.5.7 adaptive mount, arm clearance, look hysteresis, adjustable lens, wall sweep, profile and migration
+PASS contextual keyboard/controller remap, collision guards, old shortcut preservation, and config roundtrip
+PASS 1.5.8 inventory I default, one-time B/Shift migration, conflict safety, custom binds and controller preservation
+PASS 1.5.8 Chinese/Russian exact and dynamic labels, fitted widths, raster and font fallback, language save
+PASS independent Taiwan and Hong Kong/Macau Traditional locales, dialect labels, regional artwork, persistence and dynamic text
+PASS QA: partial/legacy default collisions, customized-key preservation, last-access recovery and explicit camera-reset ownership
+PASS QA: reject invalid UTF-8 scalars and release font on refusal/throw so fallback renders
+PASS optional shortcuts: only Character C enabled, reload preserved, final opener protected
+PASS font-independent Chinese/Russian dynamic and failed-image rendering, regional glyphs, aligned bounds and visible fallback
+PASS clear-all keyboard/controller, independent bindings, selection guard and saved blank controls
+PASS 207 settings switches render green ON/right knob, red OFF/left knob, with neutral unavailable/action controls and unchanged settings
+PASS syntax conversion and compilation: 98 Luau source files under Lua 5.3 compatibility shim
+PASS ammo shop: deduplication, compatible types, throwable packs, partial capacity and price
+PASS corpse retention: alive/mission guards, duplicate refusal, verified claim, distance release, toggle, cap and reset
+PASS elite variants: ambient 88/10/2, arcade 0/98/2, independent and global switches
+PASS aviation: rejected primary pilot replaced by validated fallback, model validation, airframe/crew/seat confirmation, altitude/velocity, 10x request setting, player/mission exclusion, 5-second delayed failures, security helicopter and toggle cleanup; no wanted call
+PASS loading screen: positive flags, bounded polling, rotation, aspect, fallback, stale state, toggle
+Party store: 140 hires, three pages, cap, fees, dismiss, fallen, reload, isolation and write-failure assertions passed
+PASS shared staging: blocked near ring fallback; reject all bad ground; reject occupied rings; each entity position fetched once
+PASS talent visual states: categories, filters, all visible ranks, pages, search, prerequisites, confirmation and ledger preservation
+Talent tests passed: 381 definitions/icons, 64 usable, gates, ranks, caps, respec, ten prestige cycles, codecs and all tree nodes rendered
+PASS unified screen state: sixteen tabs, bidirectional routing, mutually exclusive flags, modal protection, disabled tabs, native pause lock and cleanup
+PASS all 8 additional standalone test files
+PASS native audio: all 15 supplied PCM clips decode, strict command validation, stereo gains, four voice cap, death priority, saturation and end of playback
+PASS C unit: native_audio_test.c
+FieldKit Locker: native storage bridge loaded
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: native_slot_or_equip_refused item=D20C3144 inv=C0000003
+FieldKit Locker: not_verified_weapon_container item=D20C3144 inv=C0000003
+FieldKit Locker: not_verified_weapon_container item=D20C3144 inv=C0000003
+FieldKit Locker: unsupported_build item=D20C3144 inv=C0000003
+FieldKit Locker: already_carried item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_refused item=D20C3144 inv=C0000003
+FieldKit Locker: player_changed item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_transaction_accepted item=D20C3144 inv=C0000003
+FieldKit Locker: storage_bridge_busy item=D20C3144 inv=C0000003
+PASS native locker bridge: exact stock storage list, parent and item verification, signed inventory, one take, native bool refusal, cancellation, player check, retained memory, full-slot safety
+PASS C unit: native_locker_test.c
+PASS simulated DirectShow single run, pause position, loop, end, decode error and MP3 header checks
+PASS native music command validation and linear amplitude ramps
+PASS C unit: native_music_test.c
+PASS native progression bridge: target guard, managed array bounds, handle encoding, request lifecycle
+PASS C unit: native_progress_test.c
+PASS C unit: view_pipe_test.c
+PASS all 14385 shared PNG files and exact literal runtime references
+PASS all five ASIs: AMD64 PE DLL format and expected plugin export names present
+SKIP exact SDK comparison (pass --sdk)
+PASS: 14521 files with hashes and sizes; 517 exact old paths; 121 TOTAL package files (with 20-slot headroom); all 14400 shared artworks; all 453 failed-build private artwork paths removed.
+PASS: 518-file rejection reproduced; clean and update paths produce 121 files, 140 with all optional tracks; a 257-file projected package is rejected without discarding unknown files
+PASS 1369 localized raster dimensions; 1648 glyphs; all translated Chinese/Russian characters; installer UTF-8 BOM and eight languages
+PASS TW: 743 localized images and region-specific font coverage
+PASS HK: 743 localized images and region-specific font coverage
+PASS every bundled font glyph encoded for atlas-independent rendering; added battery and control labels covered
+PASS 1.8.1 localization table: 750 keys, 5250 non-English entries, 3572 label images, all placeholders and glyphs verified
+PASS settlement/companion original portrait and icon registry, dimensions, unique portraits and eight-language new UI/loyalty keys
+PASS 1.9 farm art: 26 unique 112px sprites; 79 eight-language keys, templates and direct status messages
+PASS 2.0 developer cooperative adapter: scan, targeted state, invalid/stale/duplicate commands and refused change
+Prepared 1 add-on(s), 1 recipe(s), one 1081-byte registry. Run FieldKit_Setup.bat to install/update.
+Prepared 0 add-on(s), 0 recipe(s), one 76-byte registry. Run FieldKit_Setup.bat to install/update.
+PASS 2.0 add-on compiler: strict schema, limits, duplicate IDs/keys, invalid glyphs, unsafe output, atomic refusal, exact manifest ownership, 43 eight-language keys, single bounded registry
+PASS 2.1 Korean source: 1630 existing keys + 532 additional entries, 2007 raster labels, 678 glyphs, installer choices and backward-compatible optional add-on localization
+PASS 2.1.1 farm supply localization: 23 new nine-language labels, shared toggle, separated summary/detail layout, two actual mock preview images
+PASS 2.2.0 localization and preview: 23 new nine-language labels, all 19 tab switches, four actual mock screens, two approved add-on destinations and strict legacy-compatible compiler
+PASS 2.3.0 garage localization: 103 nine-language phrases/templates, 15 actions, shared green/red switch, actual mock previews, identity and pre-debit guards
+PASS runner detection static coverage: 33 names, process/layout patterns, selection and existing write safety. Windows execution not performed.
+PASS 2.3.2 casino localization: 48 nine-language entries and glyph coverage, 15 original casino icons, actual draw trace preview, 70 exact replacement paths and RGBA art hashes
+PASS 2.4.0: 18 nine-language labels and messages; glyph coverage, three actual mock previews and bounded kingdom/worker model
+PASS 2.4.1: 32 nine-language labels and messages, font glyph coverage, three actual mock previews
+PASS 2.4.2: 39 nine-language labels, glyph coverage, 62 original RGBA animation/tower/map sprites, distinct frames/tiers and three actual mock-host previews
+PASS inventory 2.5.0: 41 nine-language rows and fonts, 12 distinct original armor icons, 3 draw-trace previews
+PASS release QA: all requested portable checks completed. Windows/VISE game runtime remains unverified.
+PASS exact native surface comparison against original soundtrack release: 325 inherited names, no additional native names. Five ASIs and launcher and authorized soundtrack verified byte-identical. No exact SDK ZIP or Windows/VISE game available in the execution environment.
