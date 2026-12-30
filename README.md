@@ -5,7 +5,7 @@
 
 **Loot. Evolve. Survive. Rewrite the rules.**
 
-Current development version: **2.3.1**.
+Current development version: **2.4.2**.
 
 FieldKit is an unofficial modular GTA VI gameplay overhaul built around VISE. It combines persistent RPG progression, survival, settlements and world management.
 
